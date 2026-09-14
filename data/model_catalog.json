@@ -359,19 +359,6 @@
     "notes": "维护者计划加入的变体；未提供公开实验来源，不创建伪实验记录。"
   },
   {
-    "model": "VLA-JEPA",
-    "category": "World Action Model",
-    "year": null,
-    "organization": null,
-    "paper": null,
-    "github": null,
-    "huggingface": null,
-    "parent_model": null,
-    "benchmark": "LIBERO",
-    "result_status": "pending",
-    "notes": "后续收录目标；本阶段尚未单独审核原论文与 checkpoint。"
-  },
-  {
     "model": "Fast-WAM-Optional-IDM",
     "category": "World Action Model",
     "year": 2026,
@@ -383,5 +370,96 @@
     "benchmark": "LIBERO",
     "result_status": "reported",
     "notes": "官方后续发布的 optional IDM checkpoint，区别于论文 Fast-WAM-IDM。"
+  },
+  {
+    "model": "DreamWAM",
+    "category": "World Action Model",
+    "year": 2026,
+    "organization": null,
+    "paper": "https://arxiv.org/abs/2608.04996v1",
+    "github": "https://github.com/hustvl/DreamWAM",
+    "huggingface": "https://huggingface.co/hustvl/DreamWAM/tree/70e0e2ac0a92d5375fd6dc3ebb0a1c71c71cfebd",
+    "parent_model": null,
+    "benchmark": "LIBERO",
+    "result_status": "reported",
+    "notes": "2026-09-14 核对原论文主结果。"
+  },
+  {
+    "model": "Xiaomi-Robotics-0",
+    "category": "Open-source VLA",
+    "year": 2026,
+    "organization": null,
+    "paper": "https://arxiv.org/abs/2602.12684v2",
+    "github": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-0",
+    "huggingface": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-0-LIBERO/tree/fc04bbdcc53e498695cfad95d1199091396ef55b",
+    "parent_model": null,
+    "benchmark": "LIBERO",
+    "result_status": "reported",
+    "notes": "2026-09-14 核对原论文主结果。"
+  },
+  {
+    "model": "DiT4DiT",
+    "category": "World Action Model",
+    "year": 2026,
+    "organization": null,
+    "paper": "https://arxiv.org/abs/2603.10448v2",
+    "github": "https://github.com/Mondo-Robotics/DiT4DiT",
+    "huggingface": "https://huggingface.co/mondo-robotics/dit4dit-model/tree/46237aebd3df427fcfb6a8ddc5ba5a3ab7b04a44/dit4dit_libero",
+    "parent_model": null,
+    "benchmark": "LIBERO",
+    "result_status": "reported",
+    "notes": "2026-09-14 核对原论文主结果。"
+  },
+  {
+    "model": "Cosmos Policy",
+    "category": "World Action Model",
+    "year": 2026,
+    "organization": null,
+    "paper": "https://arxiv.org/abs/2601.16163v1",
+    "github": "https://github.com/NVlabs/cosmos-policy",
+    "huggingface": "https://huggingface.co/nvidia/Cosmos-Policy-LIBERO-Predict2-2B/tree/cb689ec0e3347c13667d70a78a3447388f5c3bb8",
+    "parent_model": null,
+    "benchmark": "LIBERO",
+    "result_status": "reported",
+    "notes": "2026-09-14 核对原论文主结果。"
+  },
+  {
+    "model": "Spatial Forcing",
+    "category": "Open-source VLA",
+    "year": 2025,
+    "organization": null,
+    "paper": "https://arxiv.org/abs/2510.12276v2",
+    "github": "https://github.com/OpenHelix-Team/Spatial-Forcing",
+    "huggingface": "https://huggingface.co/collections/haofuly/spatial-forcing-68ea1bf0f1ac2c60e2ec6caa",
+    "parent_model": null,
+    "benchmark": "LIBERO",
+    "result_status": "reported",
+    "notes": "2026-09-14 核对原论文主结果。"
+  },
+  {
+    "model": "ImageWAM",
+    "category": "World Action Model",
+    "year": 2026,
+    "organization": null,
+    "paper": "https://arxiv.org/abs/2606.19531v1",
+    "github": "https://github.com/yuyangalin/ImageWAM",
+    "huggingface": "https://huggingface.co/yuyangalin/ImageWAM-FLUX.2-4B-LIBERO/tree/5d1b7651b6a0e863fe0556ddc409213c38f6ee85",
+    "parent_model": null,
+    "benchmark": "LIBERO",
+    "result_status": "reported",
+    "notes": "2026-09-14 核对原论文主结果。"
+  },
+  {
+    "model": "VLA-JEPA",
+    "category": "World Action Model",
+    "year": 2026,
+    "organization": null,
+    "paper": "https://arxiv.org/abs/2602.10098v2",
+    "github": "https://github.com/ginwind/VLA-JEPA",
+    "huggingface": "https://huggingface.co/ginwind/VLA-JEPA/tree/db32b4a4457c39921869f667ac76cf8a8fc39da8/LIBERO",
+    "parent_model": null,
+    "benchmark": "LIBERO",
+    "result_status": "reported",
+    "notes": "2026-09-14 核对原论文主结果。"
   }
 ]

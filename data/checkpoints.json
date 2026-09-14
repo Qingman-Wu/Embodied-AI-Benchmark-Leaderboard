@@ -653,19 +653,6 @@
     "notes": "尚未核实；null 不代表未发布。"
   },
   {
-    "model": "VLA-JEPA",
-    "code": null,
-    "pretrained_checkpoint": null,
-    "libero_checkpoint": null,
-    "huggingface": null,
-    "evaluation_code": null,
-    "reproduce_level": null,
-    "verified_at": null,
-    "libero_suites": null,
-    "evidence": [],
-    "notes": "尚未核实；null 不代表未发布。"
-  },
-  {
     "model": "Fast-WAM-Optional-IDM",
     "code": "released",
     "pretrained_checkpoint": null,
@@ -703,5 +690,243 @@
       }
     ],
     "notes": "仅审计官方文件与说明，未下载大权重或运行机器人实验；LIBERO checkpoint 状态不保证每条历史结果的具体权重已发布。"
+  },
+  {
+    "model": "DreamWAM",
+    "code": "released",
+    "pretrained_checkpoint": null,
+    "libero_checkpoint": "released",
+    "huggingface": "released",
+    "evaluation_code": null,
+    "reproduce_level": null,
+    "verified_at": "2026-09-14",
+    "libero_suites": [
+      "spatial",
+      "object",
+      "goal",
+      "long"
+    ],
+    "evidence": [
+      {
+        "field": "code",
+        "url": "https://github.com/hustvl/DreamWAM/blob/7c35d7d094b86fc65721cd26dfbc3194addb8fd0/scripts/train.py",
+        "locator": "Official training entry point"
+      },
+      {
+        "field": "libero_checkpoint",
+        "url": "https://huggingface.co/hustvl/DreamWAM/tree/70e0e2ac0a92d5375fd6dc3ebb0a1c71c71cfebd",
+        "locator": "Official LIBERO fine-tuned weights"
+      },
+      {
+        "field": "huggingface",
+        "url": "https://huggingface.co/hustvl/DreamWAM/tree/70e0e2ac0a92d5375fd6dc3ebb0a1c71c71cfebd",
+        "locator": "Public model repository"
+      }
+    ],
+    "notes": "发布状态与论文分数的复现状态分开记录。"
+  },
+  {
+    "model": "Xiaomi-Robotics-0",
+    "code": "released",
+    "pretrained_checkpoint": null,
+    "libero_checkpoint": "released",
+    "huggingface": "released",
+    "evaluation_code": null,
+    "reproduce_level": null,
+    "verified_at": "2026-09-14",
+    "libero_suites": [
+      "spatial",
+      "object",
+      "goal",
+      "long"
+    ],
+    "evidence": [
+      {
+        "field": "code",
+        "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-0/blob/7c316604d43357d10b06d11fae4c39290c447da5/xr0/tools/train.py",
+        "locator": "Official training entry point"
+      },
+      {
+        "field": "libero_checkpoint",
+        "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-0-LIBERO/tree/fc04bbdcc53e498695cfad95d1199091396ef55b",
+        "locator": "Official LIBERO fine-tuned weights"
+      },
+      {
+        "field": "huggingface",
+        "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-0-LIBERO/tree/fc04bbdcc53e498695cfad95d1199091396ef55b",
+        "locator": "Public model repository"
+      }
+    ],
+    "notes": "发布状态与论文分数的复现状态分开记录。"
+  },
+  {
+    "model": "DiT4DiT",
+    "code": "released",
+    "pretrained_checkpoint": null,
+    "libero_checkpoint": "released",
+    "huggingface": "released",
+    "evaluation_code": null,
+    "reproduce_level": null,
+    "verified_at": "2026-09-14",
+    "libero_suites": [
+      "spatial",
+      "object",
+      "goal",
+      "long"
+    ],
+    "evidence": [
+      {
+        "field": "code",
+        "url": "https://github.com/Mondo-Robotics/DiT4DiT/blob/66a6f3a12e2c8740157c1e478795952c040d31dd/examples/LIBERO/train_files/run_libero.sh",
+        "locator": "Official training entry point"
+      },
+      {
+        "field": "libero_checkpoint",
+        "url": "https://huggingface.co/mondo-robotics/dit4dit-model/tree/46237aebd3df427fcfb6a8ddc5ba5a3ab7b04a44/dit4dit_libero",
+        "locator": "Official LIBERO fine-tuned weights"
+      },
+      {
+        "field": "huggingface",
+        "url": "https://huggingface.co/mondo-robotics/dit4dit-model/tree/46237aebd3df427fcfb6a8ddc5ba5a3ab7b04a44/dit4dit_libero",
+        "locator": "Public model repository"
+      }
+    ],
+    "notes": "发布状态与论文分数的复现状态分开记录。"
+  },
+  {
+    "model": "Cosmos Policy",
+    "code": "released",
+    "pretrained_checkpoint": null,
+    "libero_checkpoint": "released",
+    "huggingface": "released",
+    "evaluation_code": null,
+    "reproduce_level": null,
+    "verified_at": "2026-09-14",
+    "libero_suites": [
+      "spatial",
+      "object",
+      "goal",
+      "long"
+    ],
+    "evidence": [
+      {
+        "field": "code",
+        "url": "https://github.com/NVlabs/cosmos-policy/blob/18a2accadf4e7a3531e56754102af5a24d2316da/cosmos_policy/scripts/train.py",
+        "locator": "Official training entry point"
+      },
+      {
+        "field": "libero_checkpoint",
+        "url": "https://huggingface.co/nvidia/Cosmos-Policy-LIBERO-Predict2-2B/tree/cb689ec0e3347c13667d70a78a3447388f5c3bb8",
+        "locator": "Official LIBERO fine-tuned weights"
+      },
+      {
+        "field": "huggingface",
+        "url": "https://huggingface.co/nvidia/Cosmos-Policy-LIBERO-Predict2-2B/tree/cb689ec0e3347c13667d70a78a3447388f5c3bb8",
+        "locator": "Public model repository"
+      }
+    ],
+    "notes": "发布状态与论文分数的复现状态分开记录。"
+  },
+  {
+    "model": "Spatial Forcing",
+    "code": "released",
+    "pretrained_checkpoint": null,
+    "libero_checkpoint": "released",
+    "huggingface": "released",
+    "evaluation_code": null,
+    "reproduce_level": null,
+    "verified_at": "2026-09-14",
+    "libero_suites": [
+      "spatial",
+      "object",
+      "goal",
+      "long"
+    ],
+    "evidence": [
+      {
+        "field": "code",
+        "url": "https://github.com/OpenHelix-Team/Spatial-Forcing/blob/372819b31ba9a2c8fc5989edc7d525cb187cecd5/openvla-SF/vla-scripts/finetune_align.py",
+        "locator": "Official training entry point"
+      },
+      {
+        "field": "libero_checkpoint",
+        "url": "https://huggingface.co/collections/haofuly/spatial-forcing-68ea1bf0f1ac2c60e2ec6caa",
+        "locator": "Official LIBERO fine-tuned weights"
+      },
+      {
+        "field": "huggingface",
+        "url": "https://huggingface.co/collections/haofuly/spatial-forcing-68ea1bf0f1ac2c60e2ec6caa",
+        "locator": "Public model repository"
+      }
+    ],
+    "notes": "发布状态与论文分数的复现状态分开记录。"
+  },
+  {
+    "model": "ImageWAM",
+    "code": "released",
+    "pretrained_checkpoint": null,
+    "libero_checkpoint": "released",
+    "huggingface": "released",
+    "evaluation_code": null,
+    "reproduce_level": null,
+    "verified_at": "2026-09-14",
+    "libero_suites": [
+      "spatial",
+      "object",
+      "goal",
+      "long"
+    ],
+    "evidence": [
+      {
+        "field": "code",
+        "url": "https://github.com/yuyangalin/ImageWAM/blob/5d4a341ed20a95cdb08f0293f3d44778b9a9e05a/scripts/flux2/train_flux2_klein_imagewam.sh",
+        "locator": "Official training entry point"
+      },
+      {
+        "field": "libero_checkpoint",
+        "url": "https://huggingface.co/yuyangalin/ImageWAM-FLUX.2-4B-LIBERO/tree/5d1b7651b6a0e863fe0556ddc409213c38f6ee85",
+        "locator": "Official LIBERO fine-tuned weights"
+      },
+      {
+        "field": "huggingface",
+        "url": "https://huggingface.co/yuyangalin/ImageWAM-FLUX.2-4B-LIBERO/tree/5d1b7651b6a0e863fe0556ddc409213c38f6ee85",
+        "locator": "Public model repository"
+      }
+    ],
+    "notes": "发布状态与论文分数的复现状态分开记录。"
+  },
+  {
+    "model": "VLA-JEPA",
+    "code": "released",
+    "pretrained_checkpoint": null,
+    "libero_checkpoint": "released",
+    "huggingface": "released",
+    "evaluation_code": null,
+    "reproduce_level": null,
+    "verified_at": "2026-09-14",
+    "libero_suites": [
+      "spatial",
+      "object",
+      "goal",
+      "long"
+    ],
+    "evidence": [
+      {
+        "field": "code",
+        "url": "https://github.com/ginwind/VLA-JEPA/blob/b49b016b53d5dd62e23036bd6e4a7b9481ae87b4/scripts/run_vlajepa_libero_ft.sh",
+        "locator": "Official training entry point"
+      },
+      {
+        "field": "libero_checkpoint",
+        "url": "https://huggingface.co/ginwind/VLA-JEPA/tree/db32b4a4457c39921869f667ac76cf8a8fc39da8/LIBERO",
+        "locator": "Official LIBERO fine-tuned weights"
+      },
+      {
+        "field": "huggingface",
+        "url": "https://huggingface.co/ginwind/VLA-JEPA/tree/db32b4a4457c39921869f667ac76cf8a8fc39da8/LIBERO",
+        "locator": "Public model repository"
+      }
+    ],
+    "notes": "发布状态与论文分数的复现状态分开记录。"
   }
 ]

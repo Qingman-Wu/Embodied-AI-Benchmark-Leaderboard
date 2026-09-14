@@ -129,7 +129,8 @@ class ConsolidationTests(unittest.TestCase):
         ids = {r['id'] for r in rows}
         self.assertNotIn('openvla_oft_2025_pd_ac', ids)
         self.assertNotIn('streaming_wam_2026_streaming_wam_w_o_slot_encoder_ablation', ids)
-        self.assertEqual(len(rows), 16)
+        self.assertNotIn("openvla_2024_octo_baseline", ids)
+        self.assertTrue({"DreamWAM", "Xiaomi-Robotics-0", "DiT4DiT", "Cosmos Policy", "Spatial Forcing", "ImageWAM", "VLA-JEPA"} <= {r["model"] for r in rows})
         openvla = next(r for r in rows if r['id'] == 'openvla_2024_openvla')
         self.assertIn('LingBot-VA', openvla['notes'])
         self.assertIn('Fast-WAM', openvla['notes'])

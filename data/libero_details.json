@@ -1,0 +1,1043 @@
+{
+  "dreamwam_2026_main": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "论文中的 LIBERO 设置",
+        "items": [
+          {
+            "label": "代表结果",
+            "value": "DreamWAM joint 主模型：未来 RGB 与动作联合去噪；不是 uncond 变体。"
+          },
+          {
+            "label": "数据",
+            "value": "仅标准 LIBERO 示范；四套各 10 tasks、500 demonstrations。"
+          },
+          {
+            "label": "训练",
+            "value": "8×H20；BF16；learning rate 1e-5；论文写 batch size 16，未区分全局与单卡。"
+          },
+          {
+            "label": "动作与评测",
+            "value": "预测 32 步、执行 10 步；10 denoising steps。2 个独立随机种子，每个种子 40 tasks × 50 rollouts = 2,000 rollouts。"
+          },
+          {
+            "label": "Checkpoint",
+            "value": "本文实验设置未给出训练总步数或主表 checkpoint 步数；官方发布文件为 dreamwam_joint.pt。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2608.04996v1#page=5",
+            "label": "Experimental Setup; Table 1"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/hustvl/DreamWAM/blob/7c35d7d094b86fc65721cd26dfbc3194addb8fd0/scripts/train.py",
+      "note": "官方训练入口；核对仓库文件存在，未执行训练。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/hustvl/DreamWAM/tree/70e0e2ac0a92d5375fd6dc3ebb0a1c71c71cfebd",
+      "note": "官方发布的 LIBERO 后训练权重。发布文件存在不等于已复现论文分数；checkpoint 选择信息见上文。"
+    }
+  },
+  "xiaomi_2026_main": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "论文中的 LIBERO 设置",
+        "items": [
+          {
+            "label": "数据",
+            "value": "合并 Spatial、Object、Goal、Long 训练；采用 OpenVLA 过滤失败轨迹后的 expert demonstrations。"
+          },
+          {
+            "label": "动作与评测",
+            "value": "action chunk T=10；文中说遵循 OpenVLA 标准评测协议，报告四套成功率及平均值。"
+          },
+          {
+            "label": "未报告项",
+            "value": "LIBERO 专用 batch size、训练步数及所评 checkpoint 编号未在该实验设置中说明。论文的 LEGO / towel 训练数值不作为 LIBERO 设置。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2602.12684v2#page=7",
+            "label": "Simulation evaluation; Table 1"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-0/blob/7c316604d43357d10b06d11fae4c39290c447da5/xr0/tools/train.py",
+      "note": "官方训练入口；核对仓库文件存在，未执行训练。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-0-LIBERO/tree/fc04bbdcc53e498695cfad95d1199091396ef55b",
+      "note": "官方发布的 LIBERO 后训练权重。发布文件存在不等于已复现论文分数；checkpoint 选择信息见上文。"
+    }
+  },
+  "dit4dit_2026_main": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "论文中的 LIBERO 设置",
+        "items": [
+          {
+            "label": "数据与初始化",
+            "value": "主表 from scratch 指不使用当前 benchmark 之外的 action data；视频基础模型仍使用 Cosmos-Predict2.5-2B。"
+          },
+          {
+            "label": "结果",
+            "value": "原论文 Table 1 主行 98.6；官方模型目录 dit4dit_libero/final_model/pytorch_model.pt。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2603.10448v2#page=10",
+            "label": "§5.1–5.2; Table 1"
+          }
+        ]
+      },
+      {
+        "title": "论文中的 LIBERO 设置",
+        "items": [
+          {
+            "label": "论文通用训练配置",
+            "value": "Table 4：32 GPUs、per-device batch 8、gradient accumulation 1、max train steps 100,000；未单列 LIBERO 主结果的 checkpoint 步数。"
+          },
+          {
+            "label": "优化与动作",
+            "value": "AdamW；video LR 1e-5、action LR 1e-4、最低 LR 5e-7；action horizon 16、4 inference timesteps。这些是附录通用配置，不将 max steps 当成最佳 checkpoint。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2603.10448v2#page=19",
+            "label": "Appendix A.1, Table 4"
+          }
+        ]
+      },
+      {
+        "title": "官方 LIBERO 评测入口",
+        "items": [
+          {
+            "label": "评测",
+            "value": "官方脚本对四套逐一评测，每 task 50 episodes；文档注明结果使用 RTX 5880。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/Mondo-Robotics/DiT4DiT/blob/66a6f3a12e2c8740157c1e478795952c040d31dd/docs/libero.md",
+            "label": "LIBERO guide / Evaluation"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/Mondo-Robotics/DiT4DiT/blob/66a6f3a12e2c8740157c1e478795952c040d31dd/examples/LIBERO/train_files/run_libero.sh",
+      "note": "官方训练入口；核对仓库文件存在，未执行训练。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/mondo-robotics/dit4dit-model/tree/46237aebd3df427fcfb6a8ddc5ba5a3ab7b04a44/dit4dit_libero",
+      "note": "官方发布的 LIBERO 后训练权重。发布文件存在不等于已复现论文分数；checkpoint 选择信息见上文。"
+    }
+  },
+  "cosmos_2026_main": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "论文中的 LIBERO 设置",
+        "items": [
+          {
+            "label": "训练",
+            "value": "全量微调 Cosmos-Predict2：40K gradient steps、64×H100、global batch 1920、48 小时。"
+          },
+          {
+            "label": "动作与推理",
+            "value": "action chunk 16，测试时执行全部 16 步；LIBERO 用 5 denoising steps。主表为直接策略评测，不使用 model-based planning。"
+          },
+          {
+            "label": "Checkpoint",
+            "value": "附录明确描述训练到 40K；未将其他任务的 45K / 50K checkpoint 作为 LIBERO 配置。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2601.16163v1#page=17",
+            "label": "Appendix A.2.2, A.3.1"
+          }
+        ]
+      },
+      {
+        "title": "评测协议",
+        "items": [
+          {
+            "label": "评测",
+            "value": "每 suite 10 tasks × 50 episodes = 500 trials；3 random seeds；四套共 6,000 trials。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2601.16163v1#page=8",
+            "label": "Table 1 caption"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/NVlabs/cosmos-policy/blob/18a2accadf4e7a3531e56754102af5a24d2316da/cosmos_policy/scripts/train.py",
+      "note": "官方训练入口；核对仓库文件存在，未执行训练。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/nvidia/Cosmos-Policy-LIBERO-Predict2-2B/tree/cb689ec0e3347c13667d70a78a3447388f5c3bb8",
+      "note": "官方发布的 LIBERO 后训练权重。发布文件存在不等于已复现论文分数；checkpoint 选择信息见上文。"
+    }
+  },
+  "forcing_2025_main": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "论文中的 LIBERO 设置",
+        "items": [
+          {
+            "label": "基础策略",
+            "value": "LIBERO 使用 OpenVLA-OFT 加空间表示对齐；primary + wrist 图像。π0 基础策略用于 RoboTwin，不属于本行 LIBERO。"
+          },
+          {
+            "label": "训练",
+            "value": "8×H100，150K iterations；四套各 10 tasks、500 demonstrations；该段未单列 batch size、LR 或 checkpoint 选择规则。"
+          },
+          {
+            "label": "评测原文口径",
+            "value": "论文写每 task 500 trials under random seeds，但未列 seed 数量；保留此口径，不推算总次数。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2510.12276v2#page=5",
+            "label": "§3.1–3.2; Table 1"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/OpenHelix-Team/Spatial-Forcing/blob/372819b31ba9a2c8fc5989edc7d525cb187cecd5/openvla-SF/vla-scripts/finetune_align.py",
+      "note": "官方训练入口；核对仓库文件存在，未执行训练。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/collections/haofuly/spatial-forcing-68ea1bf0f1ac2c60e2ec6caa",
+      "note": "官方发布的 LIBERO 后训练权重。发布文件存在不等于已复现论文分数；checkpoint 选择信息见上文。"
+    }
+  },
+  "imagewam_2026_main": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "论文中的 LIBERO 设置",
+        "items": [
+          {
+            "label": "代表结果",
+            "value": "FLUX.2 4B 为主实验配置；不使用额外具身数据预训练。原始四套各 500 demonstrations / 10 tasks。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2606.19531v1#page=6",
+            "label": "§4.1; Table 2"
+          }
+        ]
+      },
+      {
+        "title": "论文中的 LIBERO 设置",
+        "items": [
+          {
+            "label": "LIBERO 训练",
+            "value": "四套合并训练 10 epochs；两路相机水平拼接后 resize 至 224×448；预测未来 16 frames 和 16-step action chunk。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2606.19531v1#page=16",
+            "label": "Appendix: Implementation Details"
+          }
+        ]
+      },
+      {
+        "title": "论文中的 LIBERO 设置",
+        "items": [
+          {
+            "label": "Batch 与优化",
+            "value": "8×H20，FLUX.2 4B 为 10 samples/GPU；训练 18 小时。AdamW β=(0.9,0.95)，LR 1e-4，weight decay 0.01，5% warmup + cosine，gradient clipping 1.0。"
+          },
+          {
+            "label": "Checkpoint 与评测",
+            "value": "官方发布 model.pt；论文未明确主结果对应的 checkpoint 编号或 LIBERO seed 数，不用 RoboTwin 评测次数补填。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2606.19531v1#page=17",
+            "label": "Tables 8–10"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/yuyangalin/ImageWAM/blob/5d4a341ed20a95cdb08f0293f3d44778b9a9e05a/scripts/flux2/train_flux2_klein_imagewam.sh",
+      "note": "官方训练入口；核对仓库文件存在，未执行训练。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/yuyangalin/ImageWAM-FLUX.2-4B-LIBERO/tree/5d1b7651b6a0e863fe0556ddc409213c38f6ee85",
+      "note": "官方发布的 LIBERO 后训练权重。发布文件存在不等于已复现论文分数；checkpoint 选择信息见上文。"
+    }
+  },
+  "vla_jepa_2026_main": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "论文中的 LIBERO 设置",
+        "items": [
+          {
+            "label": "训练",
+            "value": "8 GPUs、每卡 batch 32、global batch 256；SSv2 + DROID 联合预训练 50K steps，从最后的预训练 checkpoint 继续对仿真数据训练 30K steps。"
+          },
+          {
+            "label": "优化",
+            "value": "linear warmup + cosine；VLM 和 latent world model 峰值 LR 1e-5；action head 峰值 LR 1e-4。"
+          },
+          {
+            "label": "Checkpoint",
+            "value": "30K 是论文仿真微调长度；没有额外声称它是验证集选出的最佳 checkpoint。官方 LIBERO 文件为 VLA-JEPA-LIBERO.pt。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2602.10098v2#page=17",
+            "label": "Appendix A.2"
+          }
+        ]
+      },
+      {
+        "title": "评测协议",
+        "items": [
+          {
+            "label": "评测",
+            "value": "每 task 50 episodes，每 suite 500 episodes；Table 1 未单列 seed 数量。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2602.10098v2#page=6",
+            "label": "Table 1 caption"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/ginwind/VLA-JEPA/blob/b49b016b53d5dd62e23036bd6e4a7b9481ae87b4/scripts/run_vlajepa_libero_ft.sh",
+      "note": "官方训练入口；核对仓库文件存在，未执行训练。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/ginwind/VLA-JEPA/tree/db32b4a4457c39921869f667ac76cf8a8fc39da8/LIBERO",
+      "note": "官方发布的 LIBERO 后训练权重。发布文件存在不等于已复现论文分数；checkpoint 选择信息见上文。"
+    }
+  },
+  "openvla_2024_diffusion_policy_baseline": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "论文中的 LIBERO 设置",
+        "items": [
+          {
+            "label": "数据与观测",
+            "value": "四个 suite 分别训练；只使用静态第三人称图像及语言，不使用 wrist 图像。过滤失败示范：Spatial 68、Object 46、Goal 72、Long 121 条（各套原有 500 条）。"
+          },
+          {
+            "label": "训练方法",
+            "value": "Diffusion Policy 从头训练；采用 DROID 论文实现，以 DistilBERT 任务语言 embedding 为条件。"
+          },
+          {
+            "label": "评测",
+            "value": "每 suite 每种子 500 trials，3 random seeds，即每项统计 1,500 trials。保持原始测试环境初始状态。"
+          },
+          {
+            "label": "未报告项",
+            "value": "Appendix E 未单列这行 LIBERO batch size、总训练 steps 或最佳 checkpoint 编号。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2406.09246v3#page=37",
+            "label": "Appendix E.1–E.2, Table 12"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/real-stanford/diffusion_policy/blob/main/train.py",
+      "note": "官方通用训练代码；未确认对应本行对比实验的完整 LIBERO 配方。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "未核实公开",
+      "url": null,
+      "note": "已检查官方发布资料，未找到可确认的 LIBERO 后训练权重；不代表作者没有发布。"
+    }
+  },
+  "openvla_2024_openvla": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "论文中的 LIBERO 设置",
+        "items": [
+          {
+            "label": "数据与观测",
+            "value": "四个 suite 分别训练；只使用静态第三人称图像及语言，不使用 wrist 图像。过滤失败示范：Spatial 68、Object 46、Goal 72、Long 121 条（各套原有 500 条）。"
+          },
+          {
+            "label": "训练方法",
+            "value": "OpenVLA 用 LoRA rank 32 微调。"
+          },
+          {
+            "label": "评测",
+            "value": "每 suite 每种子 500 trials，3 random seeds，即每项统计 1,500 trials。保持原始测试环境初始状态。"
+          },
+          {
+            "label": "未报告项",
+            "value": "Appendix E 未单列这行 LIBERO batch size、总训练 steps 或最佳 checkpoint 编号。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2406.09246v3#page=37",
+            "label": "Appendix E.1–E.2, Table 12"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/openvla/openvla/blob/c8f03f48af692657d3060c19588038c7220e9af9/vla-scripts/finetune.py",
+      "note": "官方训练入口。代码中的当前默认参数不自动视作本行论文实验配置。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/openvla/openvla-7b-finetuned-libero-spatial/tree/962318cec55ac10993ff0f5f43eda9a270b4c873",
+      "note": "官方 LIBERO 后训练权重已发布；未对发布权重执行复现。"
+    }
+  },
+  "openvla_oft_2025_pi0_baseline": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "这行对比结果的实验设置",
+        "items": [
+          {
+            "label": "分数出处",
+            "value": "Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success · Table I。该行是比较表中的 π0 baseline，不是该模型原论文的一次完整实验配置。"
+          },
+          {
+            "label": "LIBERO 配置",
+            "value": "来源比较表未明确该 baseline 的专用 batch size、训练步数、checkpoint 选择或文件名。保留来源报告的分数，不借用比较论文自己模型的训练配方。"
+          },
+          {
+            "label": "解释",
+            "value": "LaWAM 报告的 π0 四项分数与 OpenVLA-OFT 中的 π0 不同，因此保持独立行。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2502.19645v1#page=6",
+            "label": "Table I"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/scripts/train.py",
+      "note": "官方训练入口。代码中的当前默认参数不自动视作本行论文实验配置。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "未核实公开",
+      "url": null,
+      "note": "已检查官方发布资料，未找到可确认的 LIBERO 后训练权重；不代表作者没有发布。"
+    }
+  },
+  "openvla_oft_2025_openvla_oft_main": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "论文中的 LIBERO 设置",
+        "items": [
+          {
+            "label": "训练",
+            "value": "8×A100 或 H100 80GB；总 batch 64（每卡 8）；LoRA rank 32；LR 5e-4。Spatial / Object / Long 训练 150K，100K 后 LR 5e-5；Goal 50K。"
+          },
+          {
+            "label": "观测与动作",
+            "value": "第三人称 + wrist，224×224，加入 proprioception；continuous L1 action regression；预测并执行 8 步；LIBERO 不使用 FiLM。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2502.19645v1#page=16",
+            "label": "Appendix D, Table IV"
+          }
+        ]
+      },
+      {
+        "title": "论文中的 LIBERO 设置",
+        "items": [
+          {
+            "label": "Checkpoint 选择",
+            "value": "每 50K steps 评测 checkpoint；150K 对 Spatial、Object、Long 最佳，Goal 使用 50K。训练收敛目标为 normalized action mean L1 loss <0.01。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2502.19645v1#page=14",
+            "label": "Appendix D"
+          }
+        ]
+      },
+      {
+        "title": "评测协议",
+        "items": [
+          {
+            "label": "Trials",
+            "value": "Table I：每 suite 10 tasks × 50 episodes = 500 trials；未额外声称 3 个种子。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2502.19645v1#page=6",
+            "label": "Table I caption"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/moojink/openvla-oft/blob/e4287e94541f459edc4feabc4e181f537cd569a8/vla-scripts/finetune.py",
+      "note": "官方训练入口。代码中的当前默认参数不自动视作本行论文实验配置。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/moojink/openvla-7b-oft-finetuned-libero-spatial/tree/6d0231af0e48c5985f1ff86908f4674b84bc049b",
+      "note": "官方 LIBERO 后训练权重已发布；未对发布权重执行复现。"
+    }
+  },
+  "spatialvla_2025_spatialvla_main": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "论文中的 LIBERO 设置",
+        "items": [
+          {
+            "label": "训练",
+            "value": "对应 suite 数据上训练 200 epochs；LoRA rank 32、alpha 32，同时进行 spatial embedding adaptation。"
+          },
+          {
+            "label": "评测",
+            "value": "Table III：3 个随机种子、每个种子每 suite 500 trials。"
+          },
+          {
+            "label": "未报告项",
+            "value": "该 LIBERO 实验段落未给出独立的 batch size、LR 或所选 checkpoint 步数；不套用预训练消融配置。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2501.15830v1#page=8",
+            "label": "§IV-C; Table III"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/SpatialVLA/SpatialVLA/blob/18fd74b2a633ec8d9ec7aadcd803969555cc9fbd/train/spatialvla_finetune.py",
+      "note": "官方训练入口。代码中的当前默认参数不自动视作本行论文实验配置。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "未核实公开",
+      "url": null,
+      "note": "已检查官方发布资料，未找到可确认的 LIBERO 后训练权重；不代表作者没有发布。"
+    }
+  },
+  "fastwam_2026_fast_wam_main": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "论文中的 LIBERO 设置",
+        "items": [
+          {
+            "label": "训练数据与长度",
+            "value": "四套 LIBERO，各 500 demonstrations、10 tasks；训练 20K steps；主行无需 embodied pretraining。"
+          },
+          {
+            "label": "优化与推理",
+            "value": "AdamW，LR 1e-4，weight decay 0.01，cosine annealing，mixed precision，gradient clipping 1.0；10 denoising steps，CFG 1.0。"
+          },
+          {
+            "label": "评测",
+            "value": "40 tasks 共 2,000 trials，使用不同 random seeds；未单列 seed 数和 batch size。20K 是训练长度，未额外标注最佳 checkpoint。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2603.16666v1#page=6",
+            "label": "Implementation details; §4.1"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/yuantianyuan01/FastWAM/blob/7faa71108368fbb3b6885649f112af607427a2d4/scripts/train.py",
+      "note": "官方训练入口。代码中的当前默认参数不自动视作本行论文实验配置。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/yuanty/fastwam/tree/8eaceeb24c3cc92ff2a9c9a9d266a4941b836705",
+      "note": "包含 libero_uncond_2cam224.pt 与 Optional-IDM 发布权重；当前发布变体与论文主表 checkpoint 的精确对应关系未说明。"
+    }
+  },
+  "oawam_2026_oa_wam_main": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "论文中的 LIBERO 设置",
+        "items": [
+          {
+            "label": "Stage I",
+            "value": "slot-adapter alignment 50K steps；混合 LIBERO + DROID + OXE 子集；global batch 256；8×A100-80GB；AdamW、LR 2e-4、2K warmup。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2605.06481v1#page=38",
+            "label": "Appendix G, Stage I"
+          }
+        ]
+      },
+      {
+        "title": "论文中的 LIBERO 设置",
+        "items": [
+          {
+            "label": "Stage II",
+            "value": "仅标准 LIBERO 示范；LoRA rank 32、alpha 64、dropout 0.05；100K steps。论文写 global batch 128；LR 2e-4，EMA 0.999，gradient clipping 1.0。"
+          },
+          {
+            "label": "配置限制",
+            "value": "论文同时给出的每卡 batch / 累积 / GPU 数与 global batch 算术不一致，保留作者报告的 global batch，不据此补算其它配置。未报告主表最佳 checkpoint 选择。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2605.06481v1#page=39",
+            "label": "Appendix G, Stage II"
+          }
+        ]
+      },
+      {
+        "title": "论文中的 LIBERO 设置",
+        "items": [
+          {
+            "label": "评测",
+            "value": "按 Appendix H：每 suite 100 episodes、3 seeds；不改写成每 task 100 episodes。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2605.06481v1#page=40",
+            "label": "Appendix H"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "unknown",
+      "label": "未核实公开",
+      "url": null,
+      "note": "已检查现有来源，尚未核实官方训练代码入口。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "未核实公开",
+      "url": null,
+      "note": "已检查官方发布资料，未找到可确认的 LIBERO 后训练权重；不代表作者没有发布。"
+    }
+  },
+  "lawam_2026_pi0_baseline": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "这行对比结果的实验设置",
+        "items": [
+          {
+            "label": "分数出处",
+            "value": "LaWAM: Latent World Action Models for Efficient Dynamics-Aware Robot Policies · Table 1。该行是比较表中的 π0 baseline，不是该模型原论文的一次完整实验配置。"
+          },
+          {
+            "label": "LIBERO 配置",
+            "value": "来源比较表未明确该 baseline 的专用 batch size、训练步数、checkpoint 选择或文件名。保留来源报告的分数，不借用比较论文自己模型的训练配方。"
+          },
+          {
+            "label": "解释",
+            "value": "LaWAM 报告的 π0 四项分数与 OpenVLA-OFT 中的 π0 不同，因此保持独立行。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2606.15768v1#page=6",
+            "label": "Table 1"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/scripts/train.py",
+      "note": "官方训练入口。代码中的当前默认参数不自动视作本行论文实验配置。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "未核实公开",
+      "url": null,
+      "note": "已检查官方发布资料，未找到可确认的 LIBERO 后训练权重；不代表作者没有发布。"
+    }
+  },
+  "lawam_2026_gr00t_n1_6_baseline": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "这行对比结果的实验设置",
+        "items": [
+          {
+            "label": "分数出处",
+            "value": "LaWAM: Latent World Action Models for Efficient Dynamics-Aware Robot Policies · Table 1。该行是比较表中的 GR00T-N1.6 baseline，不是该模型原论文的一次完整实验配置。"
+          },
+          {
+            "label": "LIBERO 配置",
+            "value": "来源比较表未明确该 baseline 的专用 batch size、训练步数、checkpoint 选择或文件名。保留来源报告的分数，不借用比较论文自己模型的训练配方。"
+          },
+          {
+            "label": "解释",
+            "value": "官方通用模型/训练代码不等于这行 LIBERO 后训练 checkpoint；当前未核实到对应权重。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2606.15768v1#page=6",
+            "label": "Table 1"
+          }
+        ]
+      },
+      {
+        "title": "与原始官方发布的区别",
+        "items": [
+          {
+            "label": "官方资料",
+            "value": "NVIDIA N1.6 技术博客描述通用后训练通常 10K–30K steps、global batch ≤1K；未将这些范围明确对应到 LaWAM 中本行的四套 LIBERO 分数，因此不作为这行具体配置。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://research.nvidia.com/labs/gear/gr00t-n1_6/",
+            "label": "NVIDIA GR00T N1.6 / Experiments"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/NVIDIA/Isaac-GR00T/blob/n1.6-release/gr00t/experiment/launch_finetune.py",
+      "note": "官方通用训练代码；未确认对应本行对比实验的完整 LIBERO 配方。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "未核实公开",
+      "url": null,
+      "note": "已检查官方发布资料，未找到可确认的 LIBERO 后训练权重；不代表作者没有发布。"
+    }
+  },
+  "lawam_2026_lawam_main": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "论文中的 LIBERO 设置",
+        "items": [
+          {
+            "label": "训练",
+            "value": "四套 LIBERO，按照 OpenVLA 设置移除失败示范；25K steps，global batch size 256。"
+          },
+          {
+            "label": "评测与 checkpoint",
+            "value": "40 tasks 共 2,000 trials。Appendix D.1 未单列 seed 数或 checkpoint 选择规则，25K 标注为训练长度。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2606.15768v1#page=16",
+            "label": "Appendix D.1"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/RLinf/LaWAM/blob/7d27b9607c22034934a4b70347f8bfaba92bf692/starVLA/training/train_starvla.py",
+      "note": "官方训练入口。代码中的当前默认参数不自动视作本行论文实验配置。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/jialei02/lawam_libero_sft_release/tree/b09a207ffcde367e71439621eb1679f941b4f026",
+      "note": "官方 LIBERO 后训练权重已发布；未对发布权重执行复现。"
+    }
+  },
+  "lingbot_va_2026_gr00t_n1_baseline": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "这行对比结果的实验设置",
+        "items": [
+          {
+            "label": "分数出处",
+            "value": "Causal World Modeling for Robot Control · Table 2。该行是比较表中的 GR00T-N1 baseline，不是该模型原论文的一次完整实验配置。"
+          },
+          {
+            "label": "LIBERO 配置",
+            "value": "来源比较表未明确该 baseline 的专用 batch size、训练步数、checkpoint 选择或文件名。保留来源报告的分数，不借用比较论文自己模型的训练配方。"
+          },
+          {
+            "label": "解释",
+            "value": "官方通用模型/训练代码不等于这行 LIBERO 后训练 checkpoint；当前未核实到对应权重。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2601.21998v1#page=14",
+            "label": "Table 2"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/NVIDIA/Isaac-GR00T/blob/n1-release/scripts/gr00t_finetune.py",
+      "note": "官方通用训练代码；未确认对应本行对比实验的完整 LIBERO 配方。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "未核实公开",
+      "url": null,
+      "note": "已检查官方发布资料，未找到可确认的 LIBERO 后训练权重；不代表作者没有发布。"
+    }
+  },
+  "lingbot_va_2026_lingbot_va_main": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "论文中的 LIBERO 设置",
+        "items": [
+          {
+            "label": "训练",
+            "value": "标准四套各 10 tasks、50 demonstrations/task，过滤失败轨迹。LIBERO fine-tuning 4K steps，LR 1e-5，sequence length 1e5。"
+          },
+          {
+            "label": "评测",
+            "value": "3 个随机种子；每种子每 suite 500 trials，共 1,500 trials/suite。"
+          },
+          {
+            "label": "未报告项",
+            "value": "该 LIBERO 设置段未单列 batch size 或所评 checkpoint 文件名；不将预训练配置当作后训练配置。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2601.21998v1#page=13",
+            "label": "§4.3.2"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/Robbyant/lingbot-va/blob/7c6ffa9bfc4b83582cafc860fab4c82cc7deeeeb/script/run_va_posttrain.sh",
+      "note": "官方训练入口。代码中的当前默认参数不自动视作本行论文实验配置。"
+    },
+    "libero_weights": {
+      "status": "partial",
+      "label": "仅 Long",
+      "url": "https://huggingface.co/robbyant/lingbot-va-posttrain-libero-long/tree/0e89d1e753019988aba484e8da2dc0810e264d9f",
+      "note": "官方模型表只列出 LIBERO-Long 后训练权重；不能据此声称四个 suite 均已公开。"
+    }
+  },
+  "motus_2025_motus_main": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "论文中的 LIBERO 设置",
+        "items": [
+          {
+            "label": "收录范围",
+            "value": "原论文仅报告 LIBERO-Long：10 个长时任务，成功率 97.6。此行其它 suite 和 Avg 保留空值。"
+          },
+          {
+            "label": "训练与 checkpoint",
+            "value": "§8.2 描述采用标准 LIBERO-Long 协议，未单列 LIBERO batch size、训练 steps、checkpoint 编号或 seed 数。通用多阶段训练表不冒充 LIBERO 专用设置。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2512.13030v1#page=15",
+            "label": "§8.2; Table 9"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/thu-ml/Motus/blob/f771216802b8a1601599422f12088bee3c068c14/scripts/train.sh",
+      "note": "官方训练入口。代码中的当前默认参数不自动视作本行论文实验配置。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "未核实公开",
+      "url": null,
+      "note": "已检查官方发布资料，未找到可确认的 LIBERO 后训练权重；不代表作者没有发布。"
+    }
+  },
+  "streaming_wam_2026_streaming_wam_main": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "官方发布中的 LIBERO 设置",
+        "items": [
+          {
+            "label": "代表结果",
+            "value": "本行来自官方项目页的 Streaming-WAM 主结果（Avg 98.35），对应 action-conditioned streaming 模型。"
+          },
+          {
+            "label": "训练与 checkpoint",
+            "value": "官方仓库另有 MoT、Shared-DiT、Feature-conditioned 多套配方及各自 checkpoint；这些行分数与本行不同，不能把其 20K / 50K / 100K 设置归到当前主结果。"
+          },
+          {
+            "label": "发布",
+            "value": "官方发布 ac-stream/model.pt；当前核查资料尚未明确它在训练中的 step 编号和与主表成绩对应的 batch size。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/SJTU-DENG-Lab/Streaming-WAM/blob/e281e776907025802aa73276fea59c5a1f54f1db/examples/libero/LIBERO.md",
+            "label": "Official LIBERO guide; release sections"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/SJTU-DENG-Lab/Streaming-WAM/blob/e281e776907025802aa73276fea59c5a1f54f1db/examples/libero/LIBERO.md",
+      "note": "官方训练入口。代码中的当前默认参数不自动视作本行论文实验配置。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/SJTU-DENG-Lab/Streaming-WAM/tree/8dcc67ce14c72a5cce0c04c87a518b4ccfec217e/ac-stream",
+      "note": "使用 Streaming-WAM 的 ac-stream 发布目录；不将 joint-cd 变体混入此行。"
+    }
+  },
+  "openpi_release_pi05_30k": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "官方 LIBERO 发布设置",
+        "items": [
+          {
+            "label": "代表结果",
+            "value": "OpenPI 官方 README：π0.5 @ 30K (finetuned)，Avg 96.85；保留原始精度，不改成 96.9。"
+          },
+          {
+            "label": "训练配方与权重",
+            "value": "使用 pi05_libero config；README 明确给出 gs://openpi-assets/checkpoints/pi05_libero 为复现这些分数的 checkpoint。"
+          },
+          {
+            "label": "未报告项",
+            "value": "结果段落没有单列 batch size、seed 数或最佳 checkpoint 选择规则。当前配置文件可作训练参考，但不据此倒推发布时参数。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/examples/libero/README.md",
+            "label": "Results"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/scripts/train.py",
+      "note": "官方训练入口。代码中的当前默认参数不自动视作本行论文实验配置。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://console.cloud.google.com/storage/browser/openpi-assets/checkpoints/pi05_libero",
+      "note": "官方地址 gs://openpi-assets/checkpoints/pi05_libero；OpenPI LIBERO README 明确关联 30K finetuned 结果。"
+    }
+  }
+}

@@ -32,20 +32,26 @@ WAM 子集与 baseline 名单见 [WAM Comparison](tables/wam_comparison.md)。�
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- | --- |
 | 🔵 VLA | OpenVLA | [OpenVLA (2024)](https://arxiv.org/pdf/2406.09246v3) · Table 12 | LIBERO per-suite fine-tuning | all | 84.7 | 88.4 | 79.2 | 53.7 | 76.5 | ⭐ main | OpenVLA 原论文报告的结果；LingBot-VA、Fast-WAM、OpenVLA-OFT、SpatialVLA、OA-WAM、Streaming-WAM 论文将该结果作为 OpenVLA baseline 使用。 | `openvla_2024_openvla` |
 | 🔵 VLA | OpenVLA-OFT | [OpenVLA-OFT (2025)](https://arxiv.org/pdf/2502.19645v1) · Table I | OFT + wrist camera + proprioception | all | 97.6 | 98.4 | 97.9 | 94.5 | 97.1 | ⭐ main | OpenVLA-OFT 原论文报告的主结果；LingBot-VA 和 LaWAM 论文将其作为 baseline，Motus 在 LIBERO-Long 中也报告相同 Long 结果。 | `openvla_oft_2025_openvla_oft_main` |
+| 🔵 VLA | Spatial Forcing | [Spatial Forcing: Implicit Spatial Representation Alignment for Vision-Language-Action Model](https://arxiv.org/pdf/2510.12276v2) · Table 1 | OpenVLA-OFT + spatial alignment | all | 99.4 | 99.6 | 98.8 | 96.0 | 98.5 | ⭐ main | 使用原论文主结果；不收录消融。训练和评测设置及公开资源见 Details。 | `forcing_2025_main` |
 | 🔵 VLA | SpatialVLA | [SpatialVLA (2025)](https://arxiv.org/pdf/2501.15830v1) · Table III | LoRA + spatial embedding adaptation | all | 88.2 | 89.9 | 78.6 | 55.5 | 78.1 | ⭐ main | SpatialVLA 原论文报告的主结果；LingBot-VA 和 OA-WAM 论文对比 SpatialVLA 时使用相同结果。 | `spatialvla_2025_spatialvla_main` |
+| 🔵 VLA | Xiaomi-Robotics-0 | [Xiaomi-Robotics-0: An Open-Sourced Vision-Language-Action Model with Real-Time Execution](https://arxiv.org/pdf/2602.12684v2) · Table 1 | four-suite joint training; action chunk 10 | all | 98.8 | 100.0 | 98.8 | 97.2 | 98.7 | ⭐ main | 使用原论文主结果；不收录消融。训练和评测设置及公开资源见 Details。 | `xiaomi_2026_main` |
 | 🟣 Foundation | GR00T-N1 | [LingBot-VA (2026)](https://arxiv.org/pdf/2601.21998v1) · Table 2 | LIBERO comparison as reported in this source | all | 94.4 | 97.6 | 93.0 | 90.6 | 93.9 | baseline | LingBot-VA 论文表 2 报告的 GR00T-N1 baseline；Motus 论文仅在 LIBERO-Long 中报告 Long=90.6，与该结果一致。 | `lingbot_va_2026_gr00t_n1_baseline` |
 | 🟣 Foundation | GR00T-N1.6 | [LaWAM (2026)](https://arxiv.org/pdf/2606.15768v1) · Table 1 | LIBERO comparison as reported in this source | all | 97.7 | 98.5 | 97.5 | 94.4 | 97.0 | baseline | LaWAM 论文表 1 报告的 GR00T-N1.6 baseline；当前未找到 GR00T-N1.6 自己论文的 LIBERO 结果。 | `lawam_2026_gr00t_n1_6_baseline` |
 | 🟣 Foundation | π0 | [OpenVLA-OFT (2025)](https://arxiv.org/pdf/2502.19645v1) · Table I | LIBERO comparison as reported in this source | all | 96.8 | 98.8 | 95.8 | 85.2 | 94.2 | baseline | OpenVLA-OFT 论文表 I 报告的 π0 baseline；其他论文中的 π0 结果存在不同报告值，分别保留可核验的代表记录。 | `openvla_oft_2025_pi0_baseline` |
 | 🟣 Foundation | π0 | [LaWAM (2026)](https://arxiv.org/pdf/2606.15768v1) · Table 1 | LIBERO comparison as reported in this source | all | 98.0 | 96.8 | 94.4 | 88.4 | 94.4 | baseline | LaWAM 论文表 1 报告的 π0 baseline，分数与其他来源不同，单独保留。 | `lawam_2026_pi0_baseline` |
 | 🟣 Foundation | π0.5 | [OpenPI (official)](https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/examples/libero/README.md) · LIBERO Benchmark results | pi05_libero; 30k fine-tuned checkpoint | all | 98.8 | 98.2 | 98.0 | 92.4 | 96.85 | ⭐ main | OpenPI 官方发布的 π0.5 结果；Fast-WAM、LaWAM、OA-WAM、Streaming-WAM 论文对比 π0.5 时报告相同结果（平均值存在四舍五入差异）。 | `openpi_release_pi05_30k` |
+| 🟢 WAM | Cosmos Policy | [Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning](https://arxiv.org/pdf/2601.16163v1) · Table 1 | Cosmos-Predict2-2B; direct policy without planning | all | 98.1 | 100.0 | 98.2 | 97.6 | 98.5 | ⭐ main | 使用原论文主结果；不收录消融。训练和评测设置及公开资源见 Details。 | `cosmos_2026_main` |
+| 🟢 WAM | DiT4DiT | [DiT4DiT: Jointly Modeling Video Dynamics and Actions for Generalizable Robot Control](https://arxiv.org/pdf/2603.10448v2) · Table 1 | no external action data; Cosmos-Predict2.5-2B | all | 98.4 | 99.6 | 98.6 | 97.6 | 98.6 | ⭐ main | 使用原论文主结果；不收录消融。训练和评测设置及公开资源见 Details。 | `dit4dit_2026_main` |
+| 🟢 WAM | DreamWAM | [DreamWAM: Beyond RGB Future Prediction for World Action Models](https://arxiv.org/pdf/2608.04996v1) · Table 1 | joint RGB + action; Wan2.2-5B | all | 99.6 | 99.8 | 98.6 | 97.6 | 98.9 | ⭐ main | 使用原论文主结果；不收录消融。训练和评测设置及公开资源见 Details。 | `dreamwam_2026_main` |
 | 🟢 WAM | Fast-WAM | [Fast-WAM (2026)](https://arxiv.org/pdf/2603.16666v1) · Table 2 | No embodied pretraining; 20k steps | all | 98.2 | 100.0 | 97.0 | 95.2 | 97.6 | ⭐ main | Fast-WAM 原论文最终主变体结果；LaWAM 和 Streaming-WAM 论文对比 Fast-WAM 时使用相同结果。 | `fastwam_2026_fast_wam_main` |
+| 🟢 WAM | ImageWAM | [ImageWAM: Do World Action Models Really Need Video Generation, or Just Image Editing?](https://arxiv.org/pdf/2606.19531v1) · Table 2 | FLUX.2 4B; joint four-suite training | all | 97.2 | 99.2 | 98.8 | 98.4 | 98.4 | ⭐ main | 使用原论文主结果；不收录消融。训练和评测设置及公开资源见 Details。 | `imagewam_2026_main` |
 | 🟢 WAM | LaWAM | [LaWAM (2026)](https://arxiv.org/pdf/2606.15768v1) · Table 1 | LIBERO fine-tuning | all | 99.4 | 99.6 | 98.4 | 97.0 | 98.6 | ⭐ main | LaWAM 原论文主结果。 | `lawam_2026_lawam_main` |
 | 🟢 WAM | LingBot-VA | [LingBot-VA (2026)](https://arxiv.org/pdf/2601.21998v1) · Table 2 | LIBERO fine-tuning | all | 98.5 | 99.6 | 97.2 | 98.5 | 98.5 | ⭐ main | LingBot-VA 原论文报告的主结果；Fast-WAM 和 LaWAM 论文对比 LingBot-VA 时使用相同结果。 | `lingbot_va_2026_lingbot_va_main` |
 | 🟢 WAM | Motus | [Motus (2025)](https://arxiv.org/pdf/2512.13030v1) · Table 9 | LIBERO-Long only | long | — | — | — | 97.6 | — | ⭐ main | Motus 原论文主结果；Fast-WAM、LaWAM、Streaming-WAM 论文对比 Motus 时使用相同完整 LIBERO 结果，Motus 自己还报告 LIBERO-Long 的 Long=97.6。 | `motus_2025_motus_main` |
 | 🟢 WAM | OA-WAM | [OA-WAM (2026)](https://arxiv.org/pdf/2605.06481v1) · Table 1 | LIBERO fine-tuning | all | 98.9 | 99.0 | 97.4 | 95.9 | 97.8 | ⭐ main | OA-WAM 原论文主结果。 | `oawam_2026_oa_wam_main` |
 | 🟢 WAM | Streaming-WAM | [Streaming-WAM (official)](https://sjtu-deng-lab.github.io/Streaming-WAM/#results) · LIBERO success results | LIBERO fine-tuning | all | 98.8 | 100.0 | 97.8 | 96.8 | 98.35 | ⭐ main | Streaming-WAM 官方结果；其余论文中的重复 baseline 结果已合并到对应模型原始结果行。 | `streaming_wam_2026_streaming_wam_main` |
+| 🟢 WAM | VLA-JEPA | [VLA-JEPA: Enhancing Vision-Language-Action Model with Latent World Model](https://arxiv.org/pdf/2602.10098v2) · Table 1 | SSv2 + DROID pretraining; 30K simulation fine-tuning | all | 96.2 | 99.6 | 97.2 | 95.8 | 97.2 | ⭐ main | 使用原论文主结果；不收录消融。训练和评测设置及公开资源见 Details。 | `vla_jepa_2026_main` |
 | ⚪ Reference | Diffusion Policy | [OpenVLA (2024)](https://arxiv.org/pdf/2406.09246v3) · Table 12 | LIBERO training from scratch | all | 78.3 | 92.5 | 68.3 | 50.5 | 72.4 | baseline | 来源中列出的 baseline；不表示本项目复现，也不自动继承该论文主方法的评估次数。 | `openvla_2024_diffusion_policy_baseline` |
-| ⚪ Reference | Octo | [OpenVLA (2024)](https://arxiv.org/pdf/2406.09246v3) · Table 12 | LIBERO per-suite fine-tuning | all | 78.9 | 85.7 | 84.6 | 51.1 | 75.1 | baseline | 来源中列出的 baseline；不表示本项目复现，也不自动继承该论文主方法的评估次数。 | `openvla_2024_octo_baseline` |
 
 <!-- leaderboard:end -->
 
@@ -131,3 +137,11 @@ wam = load_dataset("/absolute/path/to/dist/hf_dataset", "wam")
   howpublished = {\url{https://github.com/Qingman-Wu/Embodied-AI-Benchmark-Leaderboard}}
 }
 ```
+
+
+### LIBERO 实验详情与公开资源
+
+网页支持点击 **Avg** 切换升降序（默认降序，缺失值置底）。
+[data/libero_details.json](data/libero_details.json) 按结果 ID 保存中文训练／评测设置、分版本来源及训练代码和 LIBERO 后训练权重链接。
+每一项说明均保留来源定位；未明确报告的参数不从其它实验补填。公开权重不等同于本项目已复现该分数，部分 suite 的发布范围单独注明。
+2026-09-14 的核查范围与待确认项见 [核查记录](notes/libero-audit-2026-09-14.md)。
