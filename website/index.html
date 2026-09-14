@@ -1,6 +1,75 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LIBERO Leaderboard · Embodied AI</title><link rel="stylesheet" href="styles.css"></head>
-<body><main class="shell"><nav class="benchmark-nav" aria-label="Leaderboard navigation"><a href="./" aria-current="page">LIBERO</a><a href="libero-plus/">LIBERO-Plus ↗</a></nav><header class="hero"><div><p class="eyebrow">EMBODIED AI · OPEN BENCHMARK</p><h1>LIBERO <span>Leaderboard</span></h1><p class="subtitle">可核验的 VLA、Foundation Model 与 World Action Model 评测结果</p></div><a class="github" href="https://github.com/Qingman-Wu/Embodied-AI-Benchmark-Leaderboard" target="_blank">View on GitHub ↗</a></header>
-<section class="stats" aria-label="数据概览"><div><strong id="record-count">—</strong><span>records</span></div><div><strong id="model-count">—</strong><span>models</span></div><div><strong>2026.09</strong><span>last verified</span></div><div class="legend"><i class="vla"></i>VLA <i class="foundation"></i>Foundation <i class="wam"></i>WAM</div></section>
-<section class="toolbar"><label class="search">⌕<input id="search" placeholder="Search models, papers, notes…" aria-label="Search models"></label><select id="filter-track"><option value="">All tracks</option><option>Open-source VLA</option><option>Foundation Robot Model</option><option>World Action Model</option><option>Reference Policy</option></select><select id="filter-suite"><option value="">All suites</option><option value="all">All suites</option><option value="long">LIBERO-Long</option></select><select id="filter-role"><option value="">All roles</option><option value="main">Main</option><option value="baseline">Baseline</option></select><button id="reset">Reset</button></section>
-<section class="table-card"><div class="table-scroll"><table id="leaderboard"><thead><tr><th>Track</th><th>Model</th><th>Source / setting</th><th>Spatial</th><th>Object</th><th>Goal</th><th>Long</th><th id="avg-heading" aria-sort="descending"><button id="sort-avg" aria-label="按 Avg 升序排序">Avg ↓</button></th><th>Role</th><th>Training code</th><th>LIBERO weights</th><th>Details</th></tr></thead><tbody><tr><td colspan="12" class="loading">Loading leaderboard data…</td></tr></tbody></table></div><p class="footnote">数据来自论文 PDF、官方项目页或官方代码仓库；<b>—</b> 表示来源未报告该项。点击 Avg 切换升降序，缺失 Avg 的记录始终置底。点击 Details 查看论文配置、评测协议与发布说明。</p></section></main><dialog id="details" aria-labelledby="details-title"><button class="close" aria-label="Close">×</button><div id="details-content"></div></dialog><script src="libero-core.js"></script><script src="app.js"></script></body></html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="探索 LIBERO 具身智能模型表现，比较四个评测套件的成功率，核查论文、训练代码和后训练权重。">
+  <title>LIBERO Leaderboard · Embodied AI</title>
+  <link rel="stylesheet" href="morandi.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="libero-core.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="view-controls.js" defer></script>
+</head>
+<body class="libero-page">
+  <a class="skip-link" href="#results">跳转到榜单</a>
+  <div class="shell" id="top">
+    <nav class="topbar" aria-label="Leaderboard navigation">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Embodied<span class="brand-light"> / intelligence index</span></span></a>
+      <div class="nav-links"><a class="active" href="./" aria-current="page">LIBERO<span class="nav-dot"></span></a><a href="libero-plus/">LIBERO-Plus <span>↗</span></a></div>
+      <a class="repo-link" href="https://github.com/Qingman-Wu/Embodied-AI-Benchmark-Leaderboard" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+    </nav>
+    <main>
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> OPEN BENCHMARK / VOL. 01</p>
+          <h1>LIBERO<br><em>Leaderboard.</em></h1>
+          <div class="hero-bottom"><a class="primary-link" href="#results">探索榜单 <span>↓</span></a><span class="hero-note">VLA · Foundation · World Action Models</span></div>
+        </div>
+        <div class="suite-explorer" aria-label="选择评测维度排序">
+          <div class="explorer-heading"><span>FOUR WAYS TO GENERALIZE</span><span>01 — 04</span></div>
+          <div class="suite-grid">
+            <button class="suite-card spatial" data-suite="spatial" aria-pressed="false"><span class="suite-index">01 <span>↗</span></span><svg viewBox="0 0 180 76" aria-hidden="true"><path class="diagram-grid" d="M20 57 90 18 160 57M38 67 108 28M58 77 128 38M20 38 90 77M40 28 110 67M60 18 130 57"/><g class="shape"><path d="m62 31 26-15 26 15-26 15z"/><path d="M62 31v25l26 15V46m26-15v25L88 71"/><path d="m62 31 26 15 26-15"/></g><path class="diagram-dash" d="M130 21v34m-8-8 8 8 8-8"/></svg><span class="suite-label">Spatial <span>空间泛化</span></span><span class="suite-hint">按 Spatial 排序 <span>→</span></span></button>
+            <button class="suite-card object" data-suite="object" aria-pressed="false"><span class="suite-index">02 <span>↗</span></span><svg viewBox="0 0 180 76" aria-hidden="true"><ellipse class="diagram-grid" cx="90" cy="59" rx="66" ry="11"/><g class="shape"><path d="M35 31h29v29H35z"/><circle cx="93" cy="42" r="19"/><path d="m135 21 19 38h-38z"/></g><path class="diagram-dash" d="M35 15h119"/></svg><span class="suite-label">Object <span>物体泛化</span></span><span class="suite-hint">按 Object 排序 <span>→</span></span></button>
+            <button class="suite-card goal" data-suite="goal" aria-pressed="false"><span class="suite-index">03 <span>↗</span></span><svg viewBox="0 0 180 76" aria-hidden="true"><g class="diagram-grid"><circle cx="90" cy="38" r="31"/><path d="M45 38h90M90 0v76"/></g><g class="shape"><circle cx="90" cy="38" r="20"/><circle cx="90" cy="38" r="8"/></g><path class="diagram-dash" d="m28 59 34-11 28-10"/><circle cx="28" cy="59" r="3" fill="currentColor"/></svg><span class="suite-label">Goal <span>目标泛化</span></span><span class="suite-hint">按 Goal 排序 <span>→</span></span></button>
+            <button class="suite-card long" data-suite="long" aria-pressed="false"><span class="suite-index">04 <span>↗</span></span><svg viewBox="0 0 180 76" aria-hidden="true"><path class="diagram-dash" d="M30 47h39V25h40v25h42"/><g class="shape"><circle cx="30" cy="47" r="10"/><rect x="61" y="17" width="16" height="16" rx="3"/><rect x="101" y="17" width="16" height="16" rx="3"/><circle cx="151" cy="50" r="10"/></g><path class="diagram-grid" d="M20 69h140"/></svg><span class="suite-label">Long <span>长程任务</span></span><span class="suite-hint">按 Long 排序 <span>→</span></span></button>
+          </div>
+          <div class="explorer-footer"><span>点击卡片，切换榜单排序维度</span><button id="restore-average">查看综合成绩 <span>↗</span></button></div>
+        </div>
+      </header>
+      <section class="stats" aria-label="数据概览">
+        <div><strong id="model-count">—</strong><span>收录模型 <small>MODELS</small></span></div>
+        <div><strong id="total-records">—</strong><span>来源记录 <small>RECORDS</small></span></div>
+        <div><strong>04</strong><span>评测套件 <small>SUITES</small></span></div>
+        <div class="verification-stat"><span class="status-dot"></span><span>来源核验日期<strong id="verified-date">—</strong></span></div>
+      </section>
+      <section class="results" id="results" aria-labelledby="results-title">
+        <div class="results-heading"><div><p class="eyebrow">THE LEADERBOARD</p><h2 id="results-title">模型表现<span id="record-count" aria-live="polite">—</span></h2></div><a class="download-link" href="../data/libero_results.jsonl" download>下载数据 <span>↓</span></a></div>
+        <div class="results-surface">
+          <div class="filter-bar">
+            <div class="track-tabs" role="group" aria-label="模型类别"><button data-track="" aria-pressed="true">全部模型</button><button data-track="World Action Model" aria-pressed="false"><i class="wam"></i>WAM</button><button data-track="Open-source VLA" aria-pressed="false"><i class="vla"></i>VLA</button><button data-track="Foundation Robot Model" aria-pressed="false"><i class="foundation"></i>Foundation</button></div>
+            <div class="search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4 4"/></svg><input id="search" type="search" placeholder="搜索模型、论文…" aria-label="Search models"><kbd>/</kbd></div>
+          </div>
+          <div class="table-toolbar">
+            <p id="sort-description">按 Avg 从高到低排序</p>
+            <div class="table-actions">
+              <details class="filter-menu"><summary><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M5 10h10M8 15h4"/></svg>筛选 <span id="filter-count"></span></summary><div class="filter-popover"><label>模型类别<select id="filter-track"><option value="">全部类别</option><option>Open-source VLA</option><option>Foundation Robot Model</option><option>World Action Model</option><option>Reference Policy</option></select></label><label>评测范围<select id="filter-suite"><option value="">全部套件</option><option value="all">四套件记录</option><option value="long">仅 Long</option></select></label><label>结果类型<select id="filter-role"><option value="">全部类型</option><option value="main">主结果 Main</option><option value="baseline">对比基线 Baseline</option></select></label><button id="reset">重置筛选与排序 ↺</button></div></details>
+              <div class="view-controls" role="group" aria-label="表格显示方式"><button id="compact-view" aria-pressed="false" title="切换行间距"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg><span>紧凑</span></button><button id="focus-scores" aria-pressed="false" title="隐藏辅助信息，专注成绩"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3H3v4m10-4h4v4M3 13v4h4m10-4v4h-4"/></svg><span>专注</span></button></div>
+            </div>
+          </div>
+          <div class="table-scroll" tabindex="0" role="region" aria-label="LIBERO 成绩，可滚动查看">
+            <table id="leaderboard"><caption class="sr-only">LIBERO 模型成功率；勾选最多三个实验记录进行对比</caption><thead><tr><th class="selection-column"><span title="勾选最多三个实验记录进行对比">＋</span></th><th class="model-column">Model <span class="th-caption">/ 模型</span></th><th data-metric="spatial" aria-sort="none"><button data-sort="spatial">Spatial <span>↕</span></button></th><th data-metric="object" aria-sort="none"><button data-sort="object">Object <span>↕</span></button></th><th data-metric="goal" aria-sort="none"><button data-sort="goal">Goal <span>↕</span></button></th><th data-metric="long" aria-sort="none"><button data-sort="long">Long <span>↕</span></button></th><th data-metric="average" id="avg-heading" aria-sort="descending"><button id="sort-avg" data-sort="average">Avg <span>↓</span></button></th><th class="assets-column">Open resources</th><th class="details-column"><span class="sr-only">详情</span></th></tr></thead><tbody><tr><td colspan="9" class="loading">正在加载榜单…</td></tr></tbody></table>
+          </div>
+          <div class="table-footer"><span><i class="status-dot"></i> 成功率 % · — 表示来源未报告 · ours 留空待填</span><span>勾选记录，逐项对比 <span>↗</span></span></div>
+        </div>
+      </section>
+      <section class="field-notes" aria-labelledby="guide-title"><div><p class="eyebrow">BEHIND THE NUMBERS</p><h2 id="guide-title">每个数字，<br><em>都有出处。</em></h2><p>理解实验设置，才能理解模型表现。</p></div><div class="notes-list"><details class="reading-guide"><summary><span><small>01</small>这些成绩如何比较？</span><span class="disclosure-mark">＋</span></summary><p>Spatial、Object、Goal 与 Long 分别报告成功率，Avg 保留来源报告值。不同训练数据、观测输入和评测协议会影响成绩；点击模型或右侧箭头，查看来源和实验设置。</p></details><details class="reading-guide"><summary><span><small>02</small>代码与权重的公开状态</span><span class="disclosure-mark">＋</span></summary><p>Code 和 Weights 根据官方发布证据标记。部分权重可能只覆盖某个套件，详情面板提供具体说明。公开状态不表示本项目已成功复现分数。</p></details><details class="reading-guide"><summary><span><small>03</small>缺失成绩与 ours 占位行</span><span class="disclosure-mark">＋</span></summary><p>— 表示来源未报告该项，排序时放在有成绩的记录之后。ours 仅为待填占位行，成绩留空，不计入已收录模型与来源记录统计。</p></details></div></section>
+    </main>
+    <footer class="page-footer"><a class="footer-brand" href="#top">Embodied<span> / intelligence index</span></a><span>可追溯 · 可比较 · 持续更新</span><a href="#top">回到顶部 ↑</a></footer>
+  </div>
+  <div id="compare-tray" class="compare-tray" hidden><div class="tray-heading"><span class="tray-icon">⇄</span><span>对比记录 <b id="compare-count">0 / 3</b></span></div><div id="compare-chips"></div><div class="tray-actions"><button id="clear-comparison">清空</button><button id="open-comparison" class="primary-button" disabled>开始对比 <span>↗</span></button></div></div>
+  <div id="notice" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="details" class="detail-drawer" aria-labelledby="details-title"><div class="drawer-top"><span>EXPERIMENT NOTES</span><button class="close icon-button" aria-label="关闭详情">×</button></div><div id="details-content"></div></dialog>
+  <dialog id="comparison" class="comparison-dialog" aria-labelledby="comparison-title"><div class="drawer-top"><span>SIDE BY SIDE / LIBERO</span><button class="icon-button" id="close-comparison" aria-label="关闭对比">×</button></div><h2 id="comparison-title">看见每一项差异。</h2><p class="comparison-note">原始成功率 · 各图均使用 0–100% 刻度 · 请结合来源与实验设置比较</p><div id="comparison-content"></div></dialog>
+</body>
+</html>

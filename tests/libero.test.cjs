@@ -12,3 +12,18 @@ test('filters retain source-specific rows and apply sorting to the matching subs
  assert.deepEqual(filterRows(rows,{query:'π0',direction:'desc'}).map(r=>r.id),['b','a']);
  assert.deepEqual(filterRows(rows,{track:'WAM',direction:'asc'}).map(r=>r.id),['c']);
 });
+
+test('suite sorting uses the selected metric and keeps missing values last',()=>{
+ const rows=[{id:'a',spatial:0,average:99},{id:'b',spatial:null,average:100},{id:'c',spatial:90,average:80}];
+ assert.deepEqual(filterRows(rows,{metric:'spatial'}).map(r=>r.id),['c','a','b']);
+ assert.deepEqual(filterRows(rows,{metric:'spatial',direction:'asc'}).map(r=>r.id),['a','c','b']);
+});
+test('comparison keeps independent records, caps at three, and permits removal when full',()=>{
+ const {toggleComparison}=require('../website/libero-core.js');
+ const selected=['pi0-source-a','pi0-source-b','dreamwam'];
+ assert.deepEqual(toggleComparison(selected,{id:'fourth'}),{ids:selected,status:'full'});
+ assert.deepEqual(toggleComparison(selected,{id:'pi0-source-a'}),{ids:['pi0-source-b','dreamwam'],status:'removed'});
+ assert.deepEqual(toggleComparison([],{id:'ours',placeholder:true}),{ids:[],status:'pending'});
+ assert.deepEqual(toggleComparison(['pi0-source-a'],{id:'pi0-source-b'}),{ids:['pi0-source-a','pi0-source-b'],status:'added'});
+ assert.deepEqual(selected,['pi0-source-a','pi0-source-b','dreamwam']);
+});

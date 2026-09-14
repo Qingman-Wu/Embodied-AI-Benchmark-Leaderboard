@@ -59,12 +59,12 @@ async function initialize() {
       name.scope = 'row';
       name.append(create('strong', row.model));
       const trained = row.training_group === 'plus_sft';
-      name.append(create('span', trained ? 'LIBERO-Plus mix-SFT' : '官方基线', trained ? 'training-tag plus-sft' : 'training-tag'));
+      name.append(create('span', row.placeholder ? '待填结果' : trained ? 'LIBERO-Plus mix-SFT' : '官方基线', trained ? 'training-tag plus-sft' : 'training-tag'));
       tr.append(name);
       for (const key of columns) {
         const value = row[key];
         const cell = create('td', null, key === 'total' ? 'total-score' : 'score');
-        cell.append(create('span', value == null ? '—' : value.toFixed(1), value == null ? 'missing' : ''));
+        cell.append(create('span', row.placeholder ? '' : value == null ? '—' : value.toFixed(1), value == null ? 'missing' : ''));
         if (key === 'total' && value != null) {
           const bar = create('span', null, 'score-bar');
           bar.setAttribute('aria-hidden', 'true');
@@ -77,7 +77,7 @@ async function initialize() {
       const sourceButton = create('button', '官方榜单 ↗', 'detail-button');
       sourceButton.setAttribute('aria-label', `查看 ${row.model} 的来源和备注`);
       sourceButton.onclick = () => showDetails(row);
-      sourceCell.append(sourceButton);
+      if (!row.placeholder) sourceCell.append(sourceButton);
       tr.append(sourceCell);
       body.append(tr);
     }
@@ -113,8 +113,10 @@ async function initialize() {
     if (!state.rows.length || state.rows.some(row => row.benchmark !== 'LIBERO-Plus')) {
       throw new Error('数据不是有效的 LIBERO-Plus 结果');
     }
+    state.rows.push({model: 'ours', placeholder: true, training_group: 'pending',
+      ...Object.fromEntries(columns.map(key => [key, null]))});
     $('#models-count').textContent = new Set(state.rows.map(row => row.model)).size;
-    $('#verified-date').textContent = state.rows.map(row => row.verified_at).sort().at(-1);
+    $('#verified-date').textContent = state.rows.filter(row => !row.placeholder).map(row => row.verified_at).sort().at(-1);
     render();
   } catch (error) {
     body.replaceChildren();
