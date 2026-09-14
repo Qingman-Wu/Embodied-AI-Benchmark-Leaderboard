@@ -20,6 +20,13 @@ jobs:
         run: python scripts/validate_json.py
       - name: Check generated Markdown and WAM projection
         run: python scripts/generate_leaderboard.py --check
+      - name: Validate independent LIBERO-Plus results
+        run: python scripts/validate_libero_plus.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test LIBERO-Plus sorting and filters
+        run: node --test tests/libero_plus.test.cjs
       - name: Install optional Hugging Face integration dependencies
         run: python -m pip install -r requirements-hf.txt
       - name: Run regression tests

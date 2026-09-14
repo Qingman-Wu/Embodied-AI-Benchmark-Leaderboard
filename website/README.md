@@ -1,6 +1,31 @@
-# Website
+# Leaderboard websites
 
-当前公开入口为仓库 README 与 `tables/` 的 Markdown 表格。本阶段不部署网站。
+- [LIBERO](https://qingman-wu.github.io/Embodied-AI-Benchmark-Leaderboard/website/)
+- [LIBERO-Plus](https://qingman-wu.github.io/Embodied-AI-Benchmark-Leaderboard/website/libero-plus/)
 
-后续网站应从 `data/libero_results.jsonl` 读取实验，支持按 track、来源、模型、设置、suite 与 checkpoint 状态筛选。
-必须显示来源链接和 null，不把不同来源合并为模型唯一分数；WAM 数据为同一事实源的子集，不能重复计数。
+Each benchmark has a separate page and separate dataset. Navigation links load a new page; no benchmark selector combines tables.
+
+Run from the **repository root**, so both pages can load their data:
+
+```bash
+python3 -m http.server 8000
+```
+
+Open `http://localhost:8000/website/` or `http://localhost:8000/website/libero-plus/`.
+Opening HTML through `file://` does not support the data fetch reliably.
+
+GitHub Pages publishes the repository root from `codex/libero-leaderboard-v1`.
+Keep `/website/` in the public URL. The LIBERO-Plus page reads
+`../../data/libero_plus_results.jsonl`; its styles and scripts stay in its own folder.
+
+Validation:
+
+```bash
+python3 scripts/validate_libero_plus.py
+python3 -m unittest discover -s tests -v
+node --test tests/libero_plus.test.cjs
+```
+
+LIBERO-Plus supports search, training-setting filtering, sorting by model or score,
+source-detail dialogs, and horizontal scrolling on narrow screens. Source totals
+are never recomputed; null scores sort last in either direction.

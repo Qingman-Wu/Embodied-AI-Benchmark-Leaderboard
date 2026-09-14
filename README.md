@@ -1,5 +1,7 @@
 # Embodied-AI-Benchmark-Leaderboard
 
+[LIBERO 在线榜单](https://qingman-wu.github.io/Embodied-AI-Benchmark-Leaderboard/website/) · [LIBERO-Plus 独立榜单](https://qingman-wu.github.io/Embodied-AI-Benchmark-Leaderboard/website/libero-plus/)
+
 ## 项目简介
 
 公开、可维护的 LIBERO Vision-Language-Action（VLA）/ World Action Model（WAM）实验数据库。
@@ -13,7 +15,7 @@
 
 当前收录 LIBERO-Spatial、LIBERO-Object、LIBERO-Goal、LIBERO-Long（也称 LIBERO-10）。
 仅报告 Long 的记录保持 `suite: "long"`，其他 suite 及全套 `average` 为 `null`。
-RoboTwin、LIBERO-Plus、SimplerEnv 暂不进入此 LIBERO 表。
+LIBERO-Plus 使用[独立页面](website/libero-plus/index.html)与[独立数据](data/libero_plus_results.jsonl)，不进入此 LIBERO 表。RoboTwin、SimplerEnv 暂未收录。
 
 ## LIBERO Leaderboard
 
