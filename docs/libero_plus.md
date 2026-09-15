@@ -1,7 +1,8 @@
 # LIBERO-Plus 数据与页面
 
-本榜单独立于原版 LIBERO。页面位于 `website/libero-plus/`，事实源为
-`data/libero_plus_results.jsonl`，由 `scripts/validate_libero_plus.py` 单独校验。
+本榜单与原版 LIBERO 共用 `website/` 页面顶部的 benchmark switcher；旧入口
+`website/libero-plus/` 仍可跳转。事实源为 `data/libero_plus_results.jsonl`，详情与公开资源索引为
+`data/libero_plus_details.json`，由 `scripts/validate_libero_plus.py` 单独校验。
 
 ## 首版范围：2026-09-14
 
@@ -30,3 +31,9 @@ Camera、Robot、Language、Light、Background、Noise、Layout 为七种扰动�
 
 新增记录必须保存八个 score 字段（允许 null）、训练设置、来源与核验日期。
 不同来源中相同模型的重复结果可在展示中合并来源备注；有分数或协议差异时保留独立记录。
+
+## 实验详情与公开资源
+
+每条记录的详情面板统一展示实验设置、八个指标、训练分组、来源版本与核验限制。
+代码和权重状态使用 `released`、`partial` 或 `unknown`；只有确认的公开资源才提供可点击链接，
+未确认的资源保留“待核验”，不把论文或榜单页面冒充模型权重。

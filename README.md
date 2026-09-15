@@ -1,6 +1,6 @@
 # Embodied-AI-Benchmark-Leaderboard
 
-[LIBERO 在线榜单](https://qingman-wu.github.io/Embodied-AI-Benchmark-Leaderboard/website/) · [LIBERO-Plus 独立榜单](https://qingman-wu.github.io/Embodied-AI-Benchmark-Leaderboard/website/libero-plus/)
+[LIBERO / LIBERO-Plus / RoboTwin 在线榜单](https://qingman-wu.github.io/Embodied-AI-Benchmark-Leaderboard/website/)
 
 ## 项目简介
 
@@ -15,7 +15,7 @@
 
 当前收录 LIBERO-Spatial、LIBERO-Object、LIBERO-Goal、LIBERO-Long（也称 LIBERO-10）。
 仅报告 Long 的记录保持 `suite: "long"`，其他 suite 及全套 `average` 为 `null`。
-LIBERO-Plus 使用[独立页面](website/libero-plus/index.html)与[独立数据](data/libero_plus_results.jsonl)，不进入此 LIBERO 表。RoboTwin、SimplerEnv 暂未收录。
+页面顶部可切换 LIBERO、LIBERO-Plus 与 RoboTwin 2.0 Clean-only 榜单；三套结果与详情数据分别保存在 `data/` 中。RoboTwin 的 Clean + Randomized 混训结果将另建独立榜单，避免与 Clean-only 协议混淆。SimplerEnv 暂未收录。
 
 ## LIBERO Leaderboard
 

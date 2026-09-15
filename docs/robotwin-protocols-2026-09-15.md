@@ -11,6 +11,7 @@
 - 15 条 Co-train（一个策略联合训练 50 tasks），5 条 Single / SFT（每任务一个检查点）。这是任务训练方式差异，不是 Clean/Random 数据混合。
 - 原始 JSON 保留在 `data/sources/robotwin_official_ccd0c5e.json`；数据校验逐条比对原始指标、训练设置与来源哈希。
 - 仅核验转录，未重新运行机器人实验。模型类别在当前榜以 Co-train / Single 显示，未额外推断模型架构。
+- 网页详情见 `data/robotwin_clean_details.json`：逐条展示实验设置、C2C/C2R/Avg、来源版本，以及已核验的代码/权重链接；未确认的资源明确标记为“待核验”。
 
 ## 后续独立榜：Clean + Randomized 混训
 
