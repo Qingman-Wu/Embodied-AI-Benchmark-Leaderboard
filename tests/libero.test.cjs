@@ -27,3 +27,17 @@ test('comparison keeps independent records, caps at three, and permits removal w
  assert.deepEqual(toggleComparison(['pi0-source-a'],{id:'pi0-source-b'}),{ids:['pi0-source-a','pi0-source-b'],status:'added'});
  assert.deepEqual(selected,['pi0-source-a','pi0-source-b','dreamwam']);
 });
+test('Plus training filters and pending records retain honest scores and counts',()=>{
+ const core=require('../website/libero-core.js');
+ const rows=[{id:'reported',model:'OpenVLA',training_group:'baseline',total:15.6},{id:'pending',verification_status:'pending',total:99},{id:'ours',placeholder:true}];
+ assert.deepEqual(core.filterRows(rows,{training:'baseline',metric:'total'}).map(r=>r.id),['reported']);
+ assert.deepEqual(core.toggleComparison([] ,rows[1]),{ids:[],status:'pending'});
+ assert.equal(core.prepareRows(rows,'libero-plus')[1].total,null);
+ assert.equal(core.recordStats(core.prepareRows(rows,'libero-plus')).records,1);
+ assert.deepEqual(core.benchmarks['libero-plus'].metrics,['camera','robot','language','light','background','noise','layout','total']);
+ assert.equal(core.prepareRows([{id:'unknown',model:'Unspecified'}],'libero-plus')[0].category,'');
+});
+test('aggregation filter separates source-reported totals from macro averages',()=>{
+ const rows=[{id:'official',aggregation:'benchmark_total',total:43.9},{id:'paper',aggregation:'macro_average',total:45.81}];
+ assert.deepEqual(filterRows(rows,{aggregation:'benchmark_total',metric:'total'}).map(r=>r.id),['official']);
+});

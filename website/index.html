@@ -6,9 +6,9 @@
   <meta name="description" content="探索 LIBERO 具身智能模型表现，比较四个评测套件的成功率，核查论文、训练代码和后训练权重。">
   <title>LIBERO Leaderboard · Embodied AI</title>
   <link rel="stylesheet" href="morandi.css?v=bba7cb47575f">
-  <link rel="stylesheet" href="styles.css?v=0e906a042b7a">
-  <script src="libero-core.js?v=010bb67326ad" defer></script>
-  <script src="app.js?v=f099aecce5a0" defer></script>
+  <link rel="stylesheet" href="styles.css?v=ad9c41e49d02">
+  <script src="libero-core.js?v=adebabfedf1b" defer></script>
+  <script src="app.js?v=0c36fd50f080" defer></script>
   <script src="view-controls.js?v=715ff7fd1098" defer></script>
 </head>
 <body class="libero-page">
@@ -16,7 +16,7 @@
   <div class="shell" id="top">
     <nav class="topbar" aria-label="Leaderboard navigation">
       <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Embodied<span class="brand-light"> / intelligence index</span></span></a>
-      <div class="nav-links"><a class="active" href="./" aria-current="page">LIBERO<span class="nav-dot"></span></a><a href="libero-plus/">LIBERO-Plus <span>↗</span></a></div>
+      <div class="nav-links benchmark-switch" role="group" aria-label="选择基准"><span class="benchmark-pill" aria-hidden="true"></span><button data-benchmark="libero" aria-pressed="true">LIBERO</button><button data-benchmark="libero-plus" aria-pressed="false">LIBERO-Plus</button></div>
       <a class="repo-link" href="https://github.com/Qingman-Wu/Embodied-AI-Benchmark-Leaderboard" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
     </nav>
     <main>
@@ -40,7 +40,7 @@
       <section class="stats" aria-label="数据概览">
         <div><strong id="model-count">—</strong><span>收录模型 <small>MODELS</small></span></div>
         <div><strong id="total-records">—</strong><span>来源记录 <small>RECORDS</small></span></div>
-        <div><strong>04</strong><span>评测套件 <small>SUITES</small></span></div>
+        <div><strong id="suite-count">04</strong><span>评测套件 <small>SUITES</small></span></div>
         <div class="verification-stat"><span class="status-dot"></span><span>来源核验日期<strong id="verified-date">—</strong></span></div>
       </section>
       <section class="results" id="results" aria-labelledby="results-title">
@@ -53,7 +53,7 @@
           <div class="table-toolbar">
             <p id="sort-description">按 Avg 从高到低排序</p>
             <div class="table-actions">
-              <details class="filter-menu"><summary><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M5 10h10M8 15h4"/></svg>筛选 <span id="filter-count"></span></summary><div class="filter-popover"><label>模型类别<select id="filter-track"><option value="">全部类别</option><option>Open-source VLA</option><option>Foundation Robot Model</option><option>World Action Model</option><option>Reference Policy</option></select></label><label>评测范围<select id="filter-suite"><option value="">全部套件</option><option value="all">四套件记录</option><option value="long">仅 Long</option></select></label><label>结果类型<select id="filter-role"><option value="">全部类型</option><option value="main">主结果 Main</option><option value="baseline">对比基线 Baseline</option></select></label><button id="reset">重置筛选与排序 ↺</button></div></details>
+              <details class="filter-menu"><summary><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M5 10h10M8 15h4"/></svg>筛选 <span id="filter-count"></span></summary><div class="filter-popover"><label>模型类别<select id="filter-track"><option value="">全部类别</option><option>Open-source VLA</option><option>Foundation Robot Model</option><option>World Action Model</option><option>Reference Policy</option></select></label><label>评测范围<select id="filter-suite"><option value="">全部套件</option><option value="all">四套件记录</option><option value="long">仅 Long</option></select></label><label>结果类型<select id="filter-role"><option value="">全部类型</option><option value="main">主结果 Main</option><option value="baseline">对比基线 Baseline</option></select></label><label>训练设置<select id="filter-training"><option value="">全部设置</option></select></label><label>聚合口径<select id="filter-aggregation"><option value="">全部口径</option><option value="benchmark_total">官方 Benchmark Total</option><option value="macro_average">七维非加权平均</option><option value="suite_average">四任务套件平均</option><option value="reported_unspecified">报告口径未统一</option></select></label><button id="reset">重置筛选与排序 ↺</button></div></details>
               <div class="view-controls" role="group" aria-label="表格显示方式"><button id="compact-view" aria-pressed="false" title="切换行间距"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg><span>紧凑</span></button><button id="focus-scores" aria-pressed="false" title="隐藏辅助信息，专注成绩"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3H3v4m10-4h4v4M3 13v4h4m10-4v4h-4"/></svg><span>专注</span></button></div>
             </div>
           </div>

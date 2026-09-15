@@ -52,3 +52,16 @@ class LiberoPlusTests(unittest.TestCase):
     def test_committed_dataset_validates(self):
         p = self.run_validator()
         self.assertEqual(p.returncode, 0, p.stdout + p.stderr)
+
+    def test_pending_scores_and_unknown_aggregation_are_rejected(self):
+        for changes in ({'verification_status': 'pending'}, {'aggregation': 'invented'}):
+            row = self.fixture()
+            row.update(changes)
+            self.assertNotEqual(self.run_validator([row]).returncode, 0)
+
+    def test_unspecified_training_and_suite_average_preserve_missing_metrics(self):
+        row = self.fixture()
+        row.update(training_group='unspecified', aggregation='suite_average')
+        for key in ('camera', 'robot', 'language', 'light', 'background', 'noise', 'layout'):
+            row[key] = None
+        self.assertEqual(self.run_validator([row]).returncode, 0)

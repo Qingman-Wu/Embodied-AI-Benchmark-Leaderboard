@@ -39,8 +39,12 @@ def validate(path):
         ids.add(row['id'])
         if row.get('benchmark') != 'LIBERO-Plus':
             raise ValueError('Only LIBERO-Plus results belong in this dataset')
-        if row.get('training_group') not in ('baseline', 'plus_sft'):
+        if row.get('training_group') not in ('baseline', 'plus_sft', 'unspecified'):
             raise ValueError('Unknown training group')
+        if row.get('aggregation', 'benchmark_total') not in ('benchmark_total', 'macro_average', 'reported_unspecified', 'suite_average'):
+            raise ValueError('Unknown aggregation')
+        if row.get('verification_status') == 'pending' and any(row.get(k) is not None for k in SCORES):
+            raise ValueError('Pending records cannot contain scores')
         for key in SCORES:
             if key not in row:
                 raise ValueError('Missing score field: ' + key)
