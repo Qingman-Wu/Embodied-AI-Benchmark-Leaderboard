@@ -9,3 +9,11 @@
 @media(max-width:760px){.benchmark-switch{width:200px}.benchmark-switch button{font-size:10px}.plus-view .hero{gap:30px}.plus-view h1{font-size:70px}.plus-view .suite-card{padding:10px 8px}.plus-view .suite-hint{display:none}}
 @media(max-width:380px){.benchmark-switch{width:165px}.brand{font-size:12px}.plus-view h1{font-size:60px}}
 @media(prefers-reduced-motion:reduce){.benchmark-pill{transition:none}}
+
+/* Shared three-benchmark navigation and Clean-only RoboTwin layout. */
+.benchmark-switch{width:360px}.benchmark-pill{width:calc((100% - 8px)/3);transform:translateX(calc(var(--active-tab,0)*100%))!important}.benchmark-switch button{flex:1 1 0;min-width:0;padding:8px 4px}
+.robotwin-view .suite-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.robotwin-view .suite-label{display:block;font-size:13px}.robotwin-view .suite-label>span{display:block;margin-top:6px;font-size:10px}.robotwin-view .suite-card{padding:14px}.robotwin-view .suite-card svg{width:100%}.robotwin-view h1{font-size:clamp(54px,6vw,86px)}.robotwin-view .detail-scores{grid-template-columns:repeat(3,1fr)}
+@media(max-width:760px){.topbar{flex-wrap:wrap;row-gap:18px}.benchmark-switch{order:3;width:100%;max-width:none}.robotwin-view h1{font-size:60px}.robotwin-view .suite-hint{display:none}.robotwin-view .suite-label{font-size:11px}.robotwin-view .suite-card{padding:10px}.robotwin-view .suite-card svg{height:90px}}
+
+.robotwin-view .suite-card{padding-bottom:38px}.robotwin-view .suite-hint{font-size:9px}.robotwin-view .model-column{min-width:250px;width:250px}.robotwin-view table{min-width:850px}
+@media(max-width:760px){.robotwin-view .suite-card{padding-bottom:15px}.robotwin-view .model-column{min-width:205px;width:205px}}

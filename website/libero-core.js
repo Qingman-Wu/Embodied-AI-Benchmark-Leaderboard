@@ -1,7 +1,8 @@
 (function(root){
   const benchmarks={
     libero:{name:'LIBERO',metrics:['spatial','object','goal','long','average'],aggregate:'average',file:'libero_results.jsonl'},
-    'libero-plus':{name:'LIBERO-Plus',metrics:['camera','robot','language','light','background','noise','layout','total'],aggregate:'total',file:'libero_plus_results.jsonl'}
+    'libero-plus':{name:'LIBERO-Plus',metrics:['camera','robot','language','light','background','noise','layout','total'],aggregate:'total',file:'libero_plus_results.jsonl'},
+    'robotwin-clean':{name:'RoboTwin 2.0',metrics:['c2c','c2r','average'],aggregate:'average',file:'robotwin_clean_results.jsonl'}
   };
   function isPending(row){return !!row.placeholder||row.verification_status==='pending';}
   function prepareRows(rows,benchmark){

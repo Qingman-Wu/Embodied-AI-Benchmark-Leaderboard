@@ -22,6 +22,8 @@ jobs:
         run: python scripts/generate_leaderboard.py --check
       - name: Validate independent LIBERO-Plus results
         run: python scripts/validate_libero_plus.py
+      - name: Validate Clean-only RoboTwin provenance
+        run: python scripts/validate_robotwin.py
       - uses: actions/setup-node@v4
         with:
           node-version: '22'

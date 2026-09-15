@@ -2,8 +2,8 @@
 const $ = selector => document.querySelector(selector);
 const state = {rows:[], filtered:[], details:{}, direction:'desc', metric:'average', selected:[], benchmark:'libero', datasets:{}};
 let metrics = ['spatial','object','goal','long','average'];
-const metricNames = {spatial:'Spatial',object:'Object',goal:'Goal',long:'Long',average:'Avg',camera:'Camera',robot:'Robot',language:'Language',light:'Light',background:'Background',noise:'Noise',layout:'Layout',total:'报告总分'};
-const labels = {'Open-source VLA':['VLA','vla'],'Foundation Robot Model':['Foundation','foundation'],'World Action Model':['WAM','wam'],'Reference Policy':['Reference','reference']};
+const metricNames = {spatial:'Spatial',object:'Object',goal:'Goal',long:'Long',average:'Avg',camera:'Camera',robot:'Robot',language:'Language',light:'Light',background:'Background',noise:'Noise',layout:'Layout',total:'报告总分',c2c:'C2C · Clean',c2r:'C2R · Random'};
+const labels = {'RoboTwin Co-train':['Co-train','vla'],'RoboTwin Single':['Single','foundation'],'Open-source VLA':['VLA','vla'],'Foundation Robot Model':['Foundation','foundation'],'World Action Model':['WAM','wam'],'Reference Policy':['Reference','reference']};
 const esc = value => String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const external = (url,text) => !url ? '' : `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(text)} ↗</a>`;
 const codeIcon = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m5 4-4 4 4 4m6-8 4 4-4 4M9 2 7 14"/></svg>';
@@ -55,7 +55,7 @@ function render() {
       return `<td class="${classes}" data-score="${metric}"${value!=null&&value===best[metric]?' title="当前筛选中该项最高成绩"':''}><span class="score-value">${value??'—'}</span>${metric===state.metric&&value!=null?`<span class="score-fill" aria-hidden="true" style="--score:${value}%"><i></i></span>`:''}</td>`;
     }).join('');
     return `<tr data-id="${esc(row.id)}" class="${placeholder?'placeholder-row ':''}${state.selected.includes(row.id)?'selected':''}"><td class="selection-column">${pending?'<span class="pending-mark">◌</span>':`<input class="compare-check" type="checkbox" data-compare="${esc(row.id)}" aria-label="对比 ${esc(row.model)}，${esc(row.paper_id)}" ${state.selected.includes(row.id)?'checked':''}>`}</td><th scope="row" class="model-column"><div class="model-main"><span class="row-index">${pending||state.benchmark==='libero-plus'?'—':String(index+1).padStart(2,'0')}</span>${placeholder?'<span class="model-button">ours</span>':`<button class="model-button" data-details="${esc(row.id)}">${esc(row.model)}</button>`}</div><div class="model-meta"><i class="track-dot ${color}"></i><span>${track}</span>${placeholder?'':`<span>·</span><span class="source" title="${esc(row.paper_id)}">${esc(row.paper_id)}</span>${row.result_role==='baseline'?'<span class="role-label">Baseline</span>':''}`}</div></th>${scores}<td class="assets-column">${placeholder?'':`<div class="resource-links">${releaseCell(evidence?.training_code,'training_code')}${releaseCell(evidence?.libero_weights,'libero_weights')}</div>`}</td><td class="details-column">${placeholder?'':`<button class="details-btn" data-details="${esc(row.id)}" aria-label="查看 ${esc(row.model)} 的实验详情">↗</button>`}</td></tr>`;
-  }).join('') || '<tr><td colspan="${metrics.length+4}" class="loading">没有匹配的记录。试试其他关键词，或重置筛选。</td></tr>';
+  }).join('') || `<tr><td colspan="${metrics.length+4}" class="loading">没有匹配的记录。试试其他关键词，或重置筛选。</td></tr>`;
   if(!matchMedia('(prefers-reduced-motion: reduce)').matches) {
     document.querySelectorAll('tbody tr[data-id]').forEach(row=>{
       const previous = positions.get(row.dataset.id);
@@ -144,6 +144,7 @@ document.addEventListener('keydown',event=>{
 document.addEventListener('click',event=>{if(!event.target.closest('.filter-menu'))$('.filter-menu').open=false;});
 const liberoCards=$('.suite-grid').innerHTML;
 const liberoGuide=$('.reading-guide p').textContent;
+const initialTracks=$('#filter-track').innerHTML;
 let switchVersion=0;
 function applyBenchmark(key) {
   const config=LiberoCore.benchmarks[key];
@@ -155,6 +156,8 @@ function applyBenchmark(key) {
   ['search','filter-track','filter-suite','filter-role','filter-training','filter-aggregation'].forEach(id=>document.getElementById(id).value='');
   $('.filter-menu').open=false;
   document.body.classList.toggle('plus-view',key==='libero-plus');
+  document.body.classList.toggle('robotwin-view',key==='robotwin-clean');
+  document.querySelector('.benchmark-switch').style.setProperty('--active-tab',Object.keys(LiberoCore.benchmarks).indexOf(key));
   document.title=config.name+' Leaderboard · Embodied AI';
   $('.hero h1').innerHTML=config.name+'<br><em>Leaderboard.</em>';
   $('.hero-copy .eyebrow').innerHTML='<span class="status-dot"></span> OPEN BENCHMARK / VOL. '+(key==='libero'?'01':'02');
@@ -163,6 +166,7 @@ function applyBenchmark(key) {
   const diagrams=[...new DOMParser().parseFromString(liberoCards,'text/html').querySelectorAll('svg')].map(svg=>svg.outerHTML);
   $('.suite-grid').innerHTML=key==='libero'?liberoCards:metrics.slice(0,-1).map((metric,index)=>`<button class="suite-card ${['spatial','object','goal','long'][index%4]}" data-suite="${metric}" aria-pressed="false"><span class="suite-index">0${index+1} <span>↗</span></span>${diagrams[index%4]}<span class="suite-label">${metricNames[metric]} <span>${translations[metric]}</span></span><span class="suite-hint">按 ${metricNames[metric]} 排序 <span>→</span></span></button>`).join('');
   $('#suite-count').textContent=key==='libero'?'04':'07';
+  $('#suite-count').nextElementSibling.innerHTML=key==='libero'?'评测套件 <small>SUITES</small>':'扰动维度 <small>DIMENSIONS</small>';
   $('.download-link').href='../data/'+config.file;
   $('.table-scroll').setAttribute('aria-label',config.name+' 成绩，可滚动查看');
   $('#leaderboard caption').textContent=config.name+' 模型成功率；勾选最多三个实验记录进行对比';
@@ -175,6 +179,22 @@ function applyBenchmark(key) {
   $('#filter-aggregation').parentElement.hidden=key==='libero';
   $('.reading-guide p').textContent=key==='libero'?liberoGuide:'Camera、Robot、Language、Light、Background、Noise 与 Layout 分别报告七类扰动成功率。报告总分保留来源值：官方 Benchmark Total、七维非加权平均与四任务套件平均并非同一口径，请使用聚合口径筛选并结合来源比较。';
   $('.table-footer>span:first-child').innerHTML=key==='libero'?'<i class="status-dot"></i> 成功率 % · — 表示来源未报告 · ours 留空待填':'<i class="status-dot"></i> 成功率 % · 总分按来源报告，聚合口径不同，请筛选后比较 · 待核实与 ours 留空';
+  $('#filter-track').innerHTML=key==='robotwin-clean'?'<option value="">全部训练方式</option><option value="RoboTwin Co-train">Co-train · 多任务</option><option value="RoboTwin Single">Single · 单任务</option>':initialTracks;
+  document.querySelectorAll('[data-track]').forEach(button=>button.hidden=key==='robotwin-clean'&&button.dataset.track!=='');
+  if(key==='robotwin-clean') {
+    $('.hero-copy .eyebrow').innerHTML='<span class="status-dot"></span> 仅 CLEAN 训练 / C2C + C2R';
+    $('.explorer-heading').innerHTML='<span>ONE TRAINING SET · TWO EVALUATIONS</span><span>CLEAN ONLY</span>';
+    $('.suite-grid').innerHTML=[['c2c','Clean → Clean','同分布评测'],['c2r','Clean → Random','随机化泛化'],['average','Average','两项成功率均值']].map(([metric,title,subtitle],index)=>`<button class="suite-card ${['spatial','object','goal'][index]}" data-suite="${metric}" aria-pressed="false"><span class="suite-index">0${index+1} <span>↗</span></span>${diagrams[index]}<span class="suite-label">${title}<span>${subtitle}</span></span><span class="suite-hint">按 ${metricNames[metric]} 排序 <span>→</span></span></button>`).join('');
+    $('#suite-count').textContent='50';
+    $('#suite-count').nextElementSibling.innerHTML='评测任务 <small>TASKS</small>';
+    $('#model-count').parentElement.querySelector('span').innerHTML='收录模型 <small>MODELS</small>';
+    $('#filter-suite').innerHTML='<option value="">全部 50 个任务</option>';
+    $('#filter-training').innerHTML='<option value="">全部训练方式</option><option value="cotrain">Co-train · 50 任务联合训练</option><option value="sft">Single · 单任务 SFT</option>';
+    $('#filter-aggregation').parentElement.hidden=true;
+    $('.reading-guide p').textContent='仅使用 Clean 训练数据：每任务 50 条演示，共 50 个任务；在 Clean 和 Randomized 场景各评测每任务 100 次。C2C = Clean → Clean；C2R = Clean → Random；Avg = (C2C + C2R) / 2。Co-train 是多任务联合训练，Single 是单任务微调，两者均不是 Clean + Random 混训。混训结果将使用独立榜单。';
+    $('.table-footer>span:first-child').innerHTML='<i class="status-dot"></i> Clean-only · C2C / C2R · 官方来源 · ours 留空待填';
+  }
+  $('#filter-suite').parentElement.hidden=key==='robotwin-clean';
   $('#comparison .drawer-top>span').textContent='SIDE BY SIDE / '+config.name;
   const stats=LiberoCore.recordStats(state.rows);
   $('#total-records').textContent=stats.records;$('#model-count').textContent=stats.models;$('#verified-date').textContent=stats.date;
@@ -186,7 +206,7 @@ async function switchBenchmark(key,animate=true) {
   const version=++switchVersion;
   const main=$('main');
   main.getAnimations().forEach(animation=>animation.cancel());
-  const direction=key==='libero-plus'?1:-1;
+  const direction=Object.keys(LiberoCore.benchmarks).indexOf(key)>Object.keys(LiberoCore.benchmarks).indexOf(state.benchmark)?1:-1;
   const motion=animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches;
   if(motion)await main.animate([{opacity:1,transform:'translateX(0)'},{opacity:0,transform:`translateX(${-direction*28}px)`}],{duration:150,easing:'ease-in',fill:'forwards'}).finished.catch(()=>{});
   if(version!==switchVersion)return;
@@ -195,13 +215,14 @@ async function switchBenchmark(key,animate=true) {
   if(motion)main.animate([{opacity:0,transform:`translateX(${direction*28}px)`},{opacity:1,transform:'translateX(0)'}],{duration:260,easing:'cubic-bezier(.2,.8,.2,1)'});
 }
 document.querySelectorAll('[data-benchmark]').forEach(button=>button.onclick=()=>{if(location.hash==='#'+button.dataset.benchmark)switchBenchmark(button.dataset.benchmark);else location.hash=button.dataset.benchmark;});
-window.addEventListener('hashchange',()=>switchBenchmark(location.hash==='#libero-plus'?'libero-plus':'libero'));
+window.addEventListener('hashchange',()=>switchBenchmark(LiberoCore.benchmarks[location.hash.slice(1)]?location.hash.slice(1):'libero'));
 async function init() {
-  const responses=await Promise.all([fetch('../data/libero_results.jsonl', {cache:'no-cache'}),fetch('../data/libero_details.json', {cache:'no-cache'}),fetch('../data/libero_plus_results.jsonl', {cache:'no-cache'})]);
+  const responses=await Promise.all([fetch('../data/libero_results.jsonl', {cache:'no-cache'}),fetch('../data/libero_details.json', {cache:'no-cache'}),fetch('../data/libero_plus_results.jsonl', {cache:'no-cache'}),fetch('../data/robotwin_clean_results.jsonl', {cache:'no-cache'})]);
   for(const response of responses)if(!response.ok)throw Error(`HTTP ${response.status}`);
   const parse=text=>text.trim().split(/\r?\n/).filter(Boolean).map(JSON.parse);
   state.datasets.libero={rows:parse(await responses[0].text()),details:await responses[1].json()};
   state.datasets['libero-plus']={rows:parse(await responses[2].text()),details:{}};
-  await switchBenchmark(location.hash==='#libero-plus'?'libero-plus':'libero',false);
+  state.datasets['robotwin-clean']={rows:parse(await responses[3].text()),details:{}};
+  await switchBenchmark(LiberoCore.benchmarks[location.hash.slice(1)]?location.hash.slice(1):'libero',false);
 }
 init().catch(error=>{$('#leaderboard tbody').innerHTML=`<tr><td colspan="${metrics.length+4}" class="loading">数据加载失败：${esc(error.message)}。请刷新重试。</td></tr>`;});

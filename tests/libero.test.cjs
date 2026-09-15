@@ -41,3 +41,11 @@ test('aggregation filter separates source-reported totals from macro averages',(
  const rows=[{id:'official',aggregation:'benchmark_total',total:43.9},{id:'paper',aggregation:'macro_average',total:45.81}];
  assert.deepEqual(filterRows(rows,{aggregation:'benchmark_total',metric:'total'}).map(r=>r.id),['official']);
 });
+
+test('RoboTwin Clean-only uses its own metrics and preserves unknown placeholders', () => {
+  const core = require('../website/libero-core.js');
+  assert.deepEqual(core.benchmarks['robotwin-clean'].metrics, ['c2c','c2r','average']);
+  const rows = core.prepareRows([{id:'ours',placeholder:true,c2c:100,c2r:100,average:100}], 'robotwin-clean');
+  assert.equal(rows[0].c2c,null);
+  assert.equal(core.recordStats(rows).records,0);
+});
