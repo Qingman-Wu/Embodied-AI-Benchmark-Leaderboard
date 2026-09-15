@@ -79,10 +79,10 @@
       "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
     },
     "libero_weights": {
-      "status": "released",
-      "label": "已公开",
+      "status": "partial",
+      "label": "部分公开",
       "url": "https://huggingface.co/openvla/openvla-7b-finetuned-libero-spatial",
-      "note": "链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。"
+      "note": "当前链接仅指向 LIBERO-Spatial 检查点；完整四套件评测需要各套件对应权重，因此不标为完整发布。"
     }
   },
   "libero_plus_official_openvla_oft": {
@@ -161,14 +161,14 @@
     "training_code": {
       "status": "released",
       "label": "已公开",
-      "url": "https://github.com/moojink/openvla-oft",
+      "url": "https://github.com/openvla-oft/openvla-oft",
       "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
     },
     "libero_weights": {
-      "status": "released",
-      "label": "已公开",
+      "status": "partial",
+      "label": "部分公开",
       "url": "https://huggingface.co/moojink/openvla-7b-oft-finetuned-libero-spatial",
-      "note": "链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。"
+      "note": "当前链接仅指向 LIBERO-Spatial 检查点；完整四套件评测需要各套件对应权重，因此不标为完整发布。"
     }
   },
   "libero_plus_official_nora": {
@@ -847,10 +847,10 @@
       }
     ],
     "training_code": {
-      "status": "released",
-      "label": "已公开",
-      "url": "https://github.com/QwenLM/Qwen-RobotManip",
-      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 Qwen-RobotManip-Context 的公开训练/评测代码链接；没有把论文或榜单链接当作资源。"
     },
     "libero_weights": {
       "status": "unknown",
@@ -1283,10 +1283,10 @@
       "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
     },
     "libero_weights": {
-      "status": "unknown",
-      "label": "待核验",
-      "url": null,
-      "note": "截至本次核验，未确认 ABot-M0 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/acvlab/ABot-M0-LIBERO",
+      "note": "链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。"
     }
   },
   "libero_plus_vla_jepa": {
@@ -1369,10 +1369,10 @@
       "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
     },
     "libero_weights": {
-      "status": "unknown",
-      "label": "待核验",
-      "url": null,
-      "note": "截至本次核验，未确认 VLA-JEPA 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/ginwind/VLA-JEPA",
+      "note": "链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。"
     }
   },
   "libero_plus_star_alpha_generalist": {
@@ -1451,7 +1451,7 @@
     "training_code": {
       "status": "released",
       "label": "已公开",
-      "url": "https://github.com/starVLA/starVLA",
+      "url": "https://github.com/starVLA/starVLA-alpha",
       "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
     },
     "libero_weights": {
@@ -1537,7 +1537,7 @@
     "training_code": {
       "status": "released",
       "label": "已公开",
-      "url": "https://github.com/starVLA/starVLA",
+      "url": "https://github.com/starVLA/starVLA-alpha",
       "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
     },
     "libero_weights": {
@@ -1799,10 +1799,10 @@
       "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
     },
     "libero_weights": {
-      "status": "unknown",
-      "label": "待核验",
-      "url": null,
-      "note": "截至本次核验，未确认 Faster-WAM 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/hustvl/FasterWAM",
+      "note": "链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。"
     }
   },
   "libero_plus_fastwam_robust": {
@@ -2229,10 +2229,10 @@
       "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
     },
     "libero_weights": {
-      "status": "unknown",
-      "label": "待核验",
-      "url": null,
-      "note": "截至本次核验，未确认 JEPA-WAM 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/CokeAnd1ce/JEPA_WAM",
+      "note": "链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。"
     }
   }
 }

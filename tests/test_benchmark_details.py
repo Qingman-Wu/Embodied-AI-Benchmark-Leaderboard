@@ -32,3 +32,24 @@ class BenchmarkDetailsTests(unittest.TestCase):
     def test_robotwin_details_cover_every_record(self):
         self._assert_complete(self._rows('data/robotwin_clean_results.jsonl'),
                               self._details('data/robotwin_clean_details.json'))
+
+    def test_resource_status_matches_the_released_artifact_scope(self):
+        plus = self._details('data/libero_plus_details.json')
+        robotwin = self._details('data/robotwin_clean_details.json')
+
+        self.assertEqual(plus['libero_plus_qwen_context']['training_code']['status'], 'unknown')
+        self.assertIsNone(plus['libero_plus_qwen_context']['training_code']['url'])
+        self.assertEqual(plus['libero_plus_official_openvla']['libero_weights']['status'], 'partial')
+        self.assertEqual(plus['libero_plus_official_openvla_oft']['libero_weights']['status'], 'partial')
+        self.assertEqual(plus['libero_plus_star_alpha_generalist']['training_code']['url'],
+                         'https://github.com/starVLA/starVLA-alpha')
+        self.assertEqual(plus['libero_plus_faster_wam']['libero_weights']['url'],
+                         'https://huggingface.co/hustvl/FasterWAM')
+        self.assertEqual(plus['libero_plus_vla_jepa']['libero_weights']['url'],
+                         'https://huggingface.co/ginwind/VLA-JEPA')
+        self.assertEqual(plus['libero_plus_jepa_wam']['libero_weights']['url'],
+                         'https://huggingface.co/CokeAnd1ce/JEPA_WAM')
+        self.assertEqual(plus['libero_plus_abot_m0']['libero_weights']['url'],
+                         'https://huggingface.co/acvlab/ABot-M0-LIBERO')
+        self.assertEqual(robotwin['robotwin_clean_cotrain:Abot_M0']['libero_weights']['url'],
+                         'https://huggingface.co/acvlab/ABot-M0-RoboTwin2')

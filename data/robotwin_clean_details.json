@@ -939,10 +939,10 @@
       "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
     },
     "libero_weights": {
-      "status": "unknown",
-      "label": "待核验",
-      "url": null,
-      "note": "截至本次核验，未确认 Abot-M0 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/acvlab/ABot-M0-RoboTwin2",
+      "note": "链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。"
     }
   },
   "robotwin_clean_cotrain:GalaxeaVLA": {

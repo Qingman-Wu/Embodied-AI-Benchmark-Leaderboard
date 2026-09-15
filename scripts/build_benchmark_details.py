@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 CODE = {
     'OpenVLA': 'https://github.com/openvla/openvla',
-    'OpenVLA-OFT': 'https://github.com/moojink/openvla-oft',
+    'OpenVLA-OFT': 'https://github.com/openvla-oft/openvla-oft',
     'NORA': 'https://github.com/declare-lab/nora',
     'WorldVLA': 'https://github.com/alibaba-damo-academy/WorldVLA',
     'UniVLA': 'https://github.com/OpenDriveLab/UniVLA',
@@ -20,10 +20,9 @@ CODE = {
     'Cosmos-Policy': 'https://github.com/NVlabs/cosmos-policy',
     'ABot-M0': 'https://github.com/amap-cvlab/ABot-Manipulation',
     'Abot-M0': 'https://github.com/amap-cvlab/ABot-Manipulation',
-    'Qwen-RobotManip-Context': 'https://github.com/QwenLM/Qwen-RobotManip',
     'VLA-JEPA': 'https://github.com/ginwind/VLA-JEPA',
-    'StarVLA-α (Generalist)': 'https://github.com/starVLA/starVLA',
-    'StarVLA-α (Specialist)': 'https://github.com/starVLA/starVLA',
+    'StarVLA-α (Generalist)': 'https://github.com/starVLA/starVLA-alpha',
+    'StarVLA-α (Specialist)': 'https://github.com/starVLA/starVLA-alpha',
     'starVLA': 'https://github.com/starVLA/starVLA',
     'DreamWAM': 'https://github.com/hustvl/DreamWAM',
     'DreamWAM-uncond': 'https://github.com/hustvl/DreamWAM',
@@ -42,18 +41,24 @@ WEIGHTS = {
     'InternVLA-A1.5': 'https://huggingface.co/InternRobotics/InternVLA-A1.5-Libero',
     'ImageWAM (FLUX.2 4B)': 'https://huggingface.co/yuyangalin/ImageWAM-FLUX.2-4B-LIBERO',
     'Cosmos-Policy': 'https://huggingface.co/nvidia/Cosmos-Policy-LIBERO-Predict2-2B',
+    'ABot-M0': 'https://huggingface.co/acvlab/ABot-M0-LIBERO',
     'DreamWAM': 'https://huggingface.co/hustvl/DreamWAM/tree/70e0e2ac0a92d5375fd6dc3ebb0a1c71c71cfebd',
     'DreamWAM-uncond': 'https://huggingface.co/hustvl/DreamWAM/tree/70e0e2ac0a92d5375fd6dc3ebb0a1c71c71cfebd',
     'FastWAM': 'https://huggingface.co/yuanty/fastwam',
+    'Faster-WAM': 'https://huggingface.co/hustvl/FasterWAM',
+    'VLA-JEPA': 'https://huggingface.co/ginwind/VLA-JEPA',
+    'JEPA-WAM': 'https://huggingface.co/CokeAnd1ce/JEPA_WAM',
 }
+
+PARTIAL_WEIGHTS = {'OpenVLA', 'OpenVLA-OFT'}
 
 
 def rows(filename):
     return [json.loads(line) for line in (ROOT / filename).read_text().splitlines() if line.strip()]
 
 
-def asset(url, label, note):
-    return {'status': 'released', 'label': label, 'url': url, 'note': note}
+def asset(url, label, note, status='released'):
+    return {'status': status, 'label': label, 'url': url, 'note': note}
 
 
 def unknown(kind, model):
@@ -65,6 +70,8 @@ def detail(row, benchmark):
     model = row['model']
     code_url = CODE.get(model)
     weight_url = WEIGHTS.get(model)
+    if model == 'Abot-M0' and benchmark != 'libero-plus':
+        weight_url = 'https://huggingface.co/acvlab/ABot-M0-RoboTwin2'
     if benchmark == 'libero-plus':
         metric_lines = '；'.join(f'{key}: {row[key] if row[key] is not None else "—"}'
                                  for key in ('camera', 'robot', 'language', 'light', 'background', 'noise', 'layout', 'total'))
@@ -78,7 +85,12 @@ def detail(row, benchmark):
         setting = row.get('setting', '—')
         source = f'{row.get("source_url", "—")}；版本 {row.get("source_version", "—")}；核验日期 {row.get("verified_at", "—")}。'
     code = asset(code_url, '已公开', '链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。') if code_url else unknown('训练/评测代码', model)
-    weights = asset(weight_url, '已公开', '链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。') if weight_url else unknown('模型权重', model)
+    if model in PARTIAL_WEIGHTS:
+        weights = asset(weight_url, '部分公开',
+                        '当前链接仅指向 LIBERO-Spatial 检查点；完整四套件评测需要各套件对应权重，因此不标为完整发布。',
+                        status='partial')
+    else:
+        weights = asset(weight_url, '已公开', '链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。') if weight_url else unknown('模型权重', model)
     return {
         'verified_at': row.get('verified_at', '2026-09-15'),
         'sections': [
