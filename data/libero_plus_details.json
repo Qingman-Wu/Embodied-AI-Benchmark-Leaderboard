@@ -1,0 +1,2238 @@
+{
+  "libero_plus_official_openvla": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "LIBERO-Plus 官方榜单基线设置"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：LIBERO-Plus Benchmark Leaderboard。camera: 0.8；robot: 3.5；language: 23.0；light: 8.1；background: 34.8；noise: 15.2；layout: 28.5；total: 15.6。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "benchmark_authors"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "LIBERO-Plus Benchmark Leaderboard"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard；版本 4976dc30028e805ff8094b55501d532c48fec182；核验日期 2026-09-14。"
+          },
+          {
+            "label": "统计口径",
+            "value": "官方基准 Total"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/openvla/openvla",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "partial",
+      "label": "部分公开",
+      "url": "https://huggingface.co/openvla/openvla-7b-finetuned-libero-spatial",
+      "note": "当前链接仅指向 LIBERO-Spatial 检查点；完整四套件评测需要各套件对应权重，因此不标为完整发布。"
+    }
+  },
+  "libero_plus_official_openvla_oft": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "LIBERO-Plus 官方榜单基线设置"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：LIBERO-Plus Benchmark Leaderboard。camera: 56.4；robot: 31.9；language: 79.5；light: 88.7；background: 93.3；noise: 75.8；layout: 74.2；total: 69.6。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "benchmark_authors"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "LIBERO-Plus Benchmark Leaderboard"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard；版本 4976dc30028e805ff8094b55501d532c48fec182；核验日期 2026-09-14。"
+          },
+          {
+            "label": "统计口径",
+            "value": "官方基准 Total"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/openvla-oft/openvla-oft",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "partial",
+      "label": "部分公开",
+      "url": "https://huggingface.co/moojink/openvla-7b-oft-finetuned-libero-spatial",
+      "note": "当前链接仅指向 LIBERO-Spatial 检查点；完整四套件评测需要各套件对应权重，因此不标为完整发布。"
+    }
+  },
+  "libero_plus_official_nora": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "LIBERO-Plus 官方榜单基线设置"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：LIBERO-Plus Benchmark Leaderboard。camera: 2.2；robot: 37.0；language: 65.1；light: 45.7；background: 58.6；noise: 12.8；layout: 62.1；total: 39.0。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "benchmark_authors"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "LIBERO-Plus Benchmark Leaderboard"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard；版本 4976dc30028e805ff8094b55501d532c48fec182；核验日期 2026-09-14。"
+          },
+          {
+            "label": "统计口径",
+            "value": "官方基准 Total"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/declare-lab/nora",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 NORA 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "libero_plus_official_worldvla": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "LIBERO-Plus 官方榜单基线设置"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：LIBERO-Plus Benchmark Leaderboard。camera: 0.1；robot: 27.9；language: 41.6；light: 43.7；background: 17.1；noise: 10.9；layout: 38.0；total: 25.0。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "benchmark_authors"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "LIBERO-Plus Benchmark Leaderboard"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard；版本 4976dc30028e805ff8094b55501d532c48fec182；核验日期 2026-09-14。"
+          },
+          {
+            "label": "统计口径",
+            "value": "官方基准 Total"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/alibaba-damo-academy/WorldVLA",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 WorldVLA 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "libero_plus_official_univla": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "LIBERO-Plus 官方榜单基线设置"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：LIBERO-Plus Benchmark Leaderboard。camera: 1.8；robot: 46.2；language: 69.6；light: 69.0；background: 81.0；noise: 21.2；layout: 31.9；total: 43.9。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "benchmark_authors"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "LIBERO-Plus Benchmark Leaderboard"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard；版本 4976dc30028e805ff8094b55501d532c48fec182；核验日期 2026-09-14。"
+          },
+          {
+            "label": "统计口径",
+            "value": "官方基准 Total"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/OpenDriveLab/UniVLA",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 UniVLA 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "libero_plus_official_pi0": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "LIBERO-Plus 官方榜单基线设置"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：LIBERO-Plus Benchmark Leaderboard。camera: 13.8；robot: 6.0；language: 58.8；light: 85.0；background: 81.4；noise: 79.0；layout: 68.9；total: 53.6。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "benchmark_authors"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "LIBERO-Plus Benchmark Leaderboard"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard；版本 4976dc30028e805ff8094b55501d532c48fec182；核验日期 2026-09-14。"
+          },
+          {
+            "label": "统计口径",
+            "value": "官方基准 Total"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/Physical-Intelligence/openpi",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 π0 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "libero_plus_official_pi0_fast": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "LIBERO-Plus 官方榜单基线设置"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：LIBERO-Plus Benchmark Leaderboard。camera: 65.1；robot: 21.6；language: 61.0；light: 73.2；background: 73.2；noise: 74.4；layout: 68.8；total: 61.6。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "benchmark_authors"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "LIBERO-Plus Benchmark Leaderboard"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard；版本 4976dc30028e805ff8094b55501d532c48fec182；核验日期 2026-09-14。"
+          },
+          {
+            "label": "统计口径",
+            "value": "官方基准 Total"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/Physical-Intelligence/openpi",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 π0-Fast 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "libero_plus_official_ript_vla": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "LIBERO-Plus 官方榜单基线设置"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：LIBERO-Plus Benchmark Leaderboard。camera: 55.2；robot: 31.2；language: 77.6；light: 88.4；background: 91.6；noise: 73.5；layout: 74.2；total: 68.4。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "benchmark_authors"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "LIBERO-Plus Benchmark Leaderboard"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard；版本 4976dc30028e805ff8094b55501d532c48fec182；核验日期 2026-09-14。"
+          },
+          {
+            "label": "统计口径",
+            "value": "官方基准 Total"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/Ariostgx/ript-vla",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 RIPT-VLA 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "libero_plus_official_openvla_oft_plus": {
+    "verified_at": "2026-09-14",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "LIBERO-Plus 数据 mix-SFT"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：LIBERO-Plus Benchmark Leaderboard。camera: 92.8；robot: 30.3；language: 85.8；light: 94.9；background: 93.9；noise: 89.3；layout: 77.6；total: 79.6。"
+          },
+          {
+            "label": "训练分组",
+            "value": "plus_sft"
+          },
+          {
+            "label": "来源主体",
+            "value": "benchmark_authors"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "LIBERO-Plus Benchmark Leaderboard"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard；版本 4976dc30028e805ff8094b55501d532c48fec182；核验日期 2026-09-14。"
+          },
+          {
+            "label": "统计口径",
+            "value": "官方基准 Total"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md#-libero-plus-benchmark-leaderboard",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 OpenVLA-OFT+ 的公开训练/评测代码链接；没有把论文或榜单链接当作资源。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 OpenVLA-OFT+ 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "libero_plus_qwen_context": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "在标准 LIBERO 上训练，直接评测 LIBERO-Plus"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://qwen.ai/blog?id=qwen-robotmanip",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：LIBERO-Plus。camera: 89.9；robot: 83.9；language: 86.5；light: 98.6；background: 99.9；noise: 97.9；layout: 87.5；total: 91.4。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "model_authors"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://qwen.ai/blog?id=qwen-robotmanip",
+            "label": "LIBERO-Plus"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://qwen.ai/blog?id=qwen-robotmanip；版本 Qwen-RobotManip · 2026-06-15；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "来源报告值（未统一聚合口径）"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://qwen.ai/blog?id=qwen-robotmanip",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 Qwen-RobotManip-Context 的公开训练/评测代码链接；没有把论文或榜单链接当作资源。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 Qwen-RobotManip-Context 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "libero_plus_pi05_robustness": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "在标准 LIBERO 上训练，直接评测 LIBERO-Plus"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2603.22078v1",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：Table 4。camera: 75.4；robot: 77.5；language: 85.6；light: 96.9；background: 94.6；noise: 89.7；layout: 85.7；total: 85.7。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "independent_evaluation"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2603.22078v1",
+            "label": "Table 4"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://arxiv.org/html/2603.22078v1；版本 2603.22078v1；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "来源报告值（未统一聚合口径）"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2603.22078v1",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/Physical-Intelligence/openpi",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 π0.5 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "libero_plus_intern_a15": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "在标准 LIBERO 上训练，直接评测 LIBERO-Plus"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://huggingface.co/InternRobotics/InternVLA-A1.5-Libero/blob/1057b2e9ea431d6d18ea3ed68b9ce2b0a447d4c9/README.md",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：Demonstrations / LIBERO-Plus。camera: 83.1；robot: 55.1；language: 86.9；light: 96.4；background: 98.2；noise: 95.6；layout: 85.2；total: 84.8。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "model_authors"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://huggingface.co/InternRobotics/InternVLA-A1.5-Libero/blob/1057b2e9ea431d6d18ea3ed68b9ce2b0a447d4c9/README.md",
+            "label": "Demonstrations / LIBERO-Plus"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://huggingface.co/InternRobotics/InternVLA-A1.5-Libero/blob/1057b2e9ea431d6d18ea3ed68b9ce2b0a447d4c9/README.md；版本 1057b2e9ea431d6d18ea3ed68b9ce2b0a447d4c9；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "来源报告值（未统一聚合口径）"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://huggingface.co/InternRobotics/InternVLA-A1.5-Libero/blob/1057b2e9ea431d6d18ea3ed68b9ce2b0a447d4c9/README.md",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/InternRobotics/InternVLA-A-series",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/InternRobotics/InternVLA-A1.5-Libero",
+      "note": "链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。"
+    }
+  },
+  "libero_plus_imagewam_flux4b": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "在标准 LIBERO 上训练，直接评测 LIBERO-Plus"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2606.19531v1",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：Table 3。camera: 80.8；robot: 50.3；language: 91.4；light: 98.1；background: 85.5；noise: 93.8；layout: 80.5；total: 83.1。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "model_authors"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2606.19531v1",
+            "label": "Table 3"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://arxiv.org/html/2606.19531v1；版本 2606.19531v1；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "来源报告值（未统一聚合口径）"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2606.19531v1",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/yuyangalin/ImageWAM",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/yuyangalin/ImageWAM-FLUX.2-4B-LIBERO",
+      "note": "链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。"
+    }
+  },
+  "libero_plus_cosmos_robustness": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "在标准 LIBERO 上训练，直接评测 LIBERO-Plus"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2603.22078v1",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：Table 4。camera: 75.8；robot: 63.3；language: 81.7；light: 96.5；background: 88.9；noise: 92.7；layout: 82.2；total: 82.2。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "independent_evaluation"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2603.22078v1",
+            "label": "Table 4"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://arxiv.org/html/2603.22078v1；版本 2603.22078v1；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "来源报告值（未统一聚合口径）"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2603.22078v1",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/NVlabs/cosmos-policy",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/nvidia/Cosmos-Policy-LIBERO-Predict2-2B",
+      "note": "链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。"
+    }
+  },
+  "libero_plus_abot_m0": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "在标准 LIBERO 上训练，直接评测 LIBERO-Plus"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2602.11236v1",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：Table 4。camera: 60.4；robot: 67.9；language: 86.4；light: 96.2；background: 91.6；noise: 86.4；layout: 82.6；total: 80.5。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "model_authors"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2602.11236v1",
+            "label": "Table 4"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://arxiv.org/html/2602.11236v1；版本 2602.11236v1；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "来源报告值（未统一聚合口径）"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2602.11236v1",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/amap-cvlab/ABot-Manipulation",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/acvlab/ABot-M0-LIBERO",
+      "note": "链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。"
+    }
+  },
+  "libero_plus_vla_jepa": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "在标准 LIBERO 上训练，直接评测 LIBERO-Plus"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2602.10098v2",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：Table 3。camera: 63.3；robot: 67.1；language: 85.4；light: 95.6；background: 93.6；noise: 66.3；layout: 85.1；total: 79.5。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "model_authors"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2602.10098v2",
+            "label": "Table 3"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://arxiv.org/html/2602.10098v2；版本 2602.10098v2；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "来源报告值（未统一聚合口径）"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2602.10098v2",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/ginwind/VLA-JEPA",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/ginwind/VLA-JEPA",
+      "note": "链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。"
+    }
+  },
+  "libero_plus_star_alpha_generalist": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "在标准 LIBERO 上训练，直接评测 LIBERO-Plus"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2604.11757v1",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：Table 17。camera: 52.5；robot: 64.3；language: 86.2；light: 97.8；background: 98.1；noise: 80.2；layout: 79.1；total: 79.7。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "model_authors"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2604.11757v1",
+            "label": "Table 17"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://arxiv.org/html/2604.11757v1；版本 2604.11757v1；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "来源报告值（未统一聚合口径）"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2604.11757v1",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/starVLA/starVLA-alpha",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 StarVLA-α (Generalist) 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "libero_plus_star_alpha_specialist": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "在标准 LIBERO 上训练，直接评测 LIBERO-Plus"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2604.11757v1",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：Table 17。camera: 48.7；robot: 63.4；language: 86.8；light: 95.8；background: 94.6；noise: 75.0；layout: 80.2；total: 77.8。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "model_authors"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2604.11757v1",
+            "label": "Table 17"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://arxiv.org/html/2604.11757v1；版本 2604.11757v1；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "来源报告值（未统一聚合口径）"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2604.11757v1",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/starVLA/starVLA-alpha",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 StarVLA-α (Specialist) 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "libero_plus_dreamwam_joint": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "在标准 LIBERO 上训练，直接评测 LIBERO-Plus"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2608.04996v1",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：Table 2。camera: 53.78；robot: 63.61；language: 94.8；light: 96.67；background: 71.56；noise: 67.15；layout: 80.72；total: 75.47。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "model_authors"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2608.04996v1",
+            "label": "Table 2"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://arxiv.org/html/2608.04996v1；版本 2608.04996v1；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "七维非加权平均"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2608.04996v1",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/hustvl/DreamWAM",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/hustvl/DreamWAM/tree/70e0e2ac0a92d5375fd6dc3ebb0a1c71c71cfebd",
+      "note": "链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。"
+    }
+  },
+  "libero_plus_dreamwam_uncond": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "在标准 LIBERO 上训练，直接评测 LIBERO-Plus"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2608.04996v1",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：Table 2。camera: 30.39；robot: 59.23；language: 77.29；light: 85.9；background: 64.68；noise: 56.65；layout: 69.97；total: 63.44。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "model_authors"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2608.04996v1",
+            "label": "Table 2"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://arxiv.org/html/2608.04996v1；版本 2608.04996v1；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "七维非加权平均"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2608.04996v1",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/hustvl/DreamWAM",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/hustvl/DreamWAM/tree/70e0e2ac0a92d5375fd6dc3ebb0a1c71c71cfebd",
+      "note": "链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。"
+    }
+  },
+  "libero_plus_faster_wam": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "在标准 LIBERO 上训练，直接评测 LIBERO-Plus"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2608.02365v1",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：Table 2。camera: 67.9；robot: 49.0；language: 92.1；light: 94.3；background: 57.0；noise: 82.3；layout: 82.7；total: 75.0。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "model_authors"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2608.02365v1",
+            "label": "Table 2"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://arxiv.org/html/2608.02365v1；版本 2608.02365v1；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "来源报告值（未统一聚合口径）"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2608.02365v1",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/hustvl/FasterWAM",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/hustvl/FasterWAM",
+      "note": "链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。"
+    }
+  },
+  "libero_plus_fastwam_robust": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "在标准 LIBERO 上训练，直接评测 LIBERO-Plus"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2608.05903v2",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：Tables 1–2。camera: 16.3；robot: 44.4；language: 68.1；light: 78.9；background: 52.3；noise: 37.9；layout: 60.5；total: 49.7。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "independent_evaluation"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2608.05903v2",
+            "label": "Tables 1–2"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://arxiv.org/html/2608.05903v2；版本 2608.05903v2；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "来源报告值（未统一聚合口径）"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2608.05903v2",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/yuantianyuan01/FastWAM",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/yuanty/fastwam",
+      "note": "链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。"
+    }
+  },
+  "libero_plus_lda_robust": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "在标准 LIBERO 上训练，直接评测 LIBERO-Plus"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2608.05903v2",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：Table 1。camera: —；robot: —；language: —；light: —；background: —；noise: —；layout: —；total: 45.5。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "third_party_reported"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2608.05903v2",
+            "label": "Table 1"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://arxiv.org/html/2608.05903v2；版本 2608.05903v2；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "来源报告值（未统一聚合口径）"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2608.05903v2",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/jiangranlv/LDA-1B",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 LDA-1B 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "libero_plus_gr00t_rldx": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "RLDX-1 论文评测设置（训练口径需结合其附录）"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2605.03269v1",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：Table 1(a)。camera: —；robot: —；language: —；light: —；background: —；noise: —；layout: —；total: 66.3。"
+          },
+          {
+            "label": "训练分组",
+            "value": "unspecified"
+          },
+          {
+            "label": "来源主体",
+            "value": "third_party_reported"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2605.03269v1",
+            "label": "Table 1(a)"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://arxiv.org/html/2605.03269v1；版本 2605.03269v1；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "来源报告值（未统一聚合口径）"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2605.03269v1",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/NVIDIA/Isaac-GR00T",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 GR00T N1.5 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "libero_plus_molmo_etts": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "E-TTS 论文设置；四套件汇总，七维明细未报告"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://27yw.github.io/E-TTS-Web/",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：Table 3。camera: —；robot: —；language: —；light: —；background: —；noise: —；layout: —；total: 85.24。"
+          },
+          {
+            "label": "训练分组",
+            "value": "unspecified"
+          },
+          {
+            "label": "来源主体",
+            "value": "third_party_reported"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://27yw.github.io/E-TTS-Web/",
+            "label": "Table 3"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://27yw.github.io/E-TTS-Web/；版本 E-TTS · 官方项目页；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "四任务套件平均"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://27yw.github.io/E-TTS-Web/",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/allenai/molmo-act",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 MolmoAct 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "libero_plus_jepa_wam": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "在标准 LIBERO 上训练，直接评测 LIBERO-Plus"
+          },
+          {
+            "label": "协议说明",
+            "value": "LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2608.09381v1",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：Table 2。camera: 79.2；robot: 59.2；language: 68.2；light: 93.3；background: 94.6；noise: 83.6；layout: 76.1；total: 79.2。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "model_authors"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2608.09381v1",
+            "label": "Table 2"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://arxiv.org/html/2608.09381v1；版本 2608.09381v1；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "来源报告值（未统一聚合口径）"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/html/2608.09381v1",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/SpriteWithoutIce/JEPA_WAM",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/CokeAnd1ce/JEPA_WAM",
+      "note": "链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。"
+    }
+  }
+}

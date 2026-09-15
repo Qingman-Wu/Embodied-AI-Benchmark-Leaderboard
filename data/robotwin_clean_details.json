@@ -1,0 +1,1722 @@
+{
+  "robotwin_clean_cotrain:GigaBrain_0_7": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "RoboTwin 2.0"
+          },
+          {
+            "label": "训练与评测",
+            "value": "Clean-only · 多任务联合训练 · 每任务 50 条 Clean 演示 · 50 tasks · Aloha-AgileX"
+          },
+          {
+            "label": "协议说明",
+            "value": "RoboTwin 2.0 Clean-only 训练；每任务 50 条 demo_clean，共 50 个任务，在 demo_clean 与 demo_randomized 各评测 100 次。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：entries / cotrain:GigaBrain_0_7。C2C: 66.8；C2R: 67.9；Avg: 67.35。"
+          },
+          {
+            "label": "训练分组",
+            "value": "cotrain"
+          },
+          {
+            "label": "来源主体",
+            "value": "GigaAI"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "entries / cotrain:GigaBrain_0_7"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json；版本 ccd0c5e841bc5a94c384e0a650b190071b7a85e2；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "(C2C + C2R) / 2，按官方公式计算"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 GigaBrain-0.7 的公开训练/评测代码链接；没有把论文或榜单链接当作资源。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 GigaBrain-0.7 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "robotwin_clean_cotrain:Pi_05": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "RoboTwin 2.0"
+          },
+          {
+            "label": "训练与评测",
+            "value": "Clean-only · 多任务联合训练 · 每任务 50 条 Clean 演示 · 50 tasks · Aloha-AgileX"
+          },
+          {
+            "label": "协议说明",
+            "value": "RoboTwin 2.0 Clean-only 训练；每任务 50 条 demo_clean，共 50 个任务，在 demo_clean 与 demo_randomized 各评测 100 次。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：entries / cotrain:Pi_05。C2C: 70.7；C2R: 46.0；Avg: 58.35。"
+          },
+          {
+            "label": "训练分组",
+            "value": "cotrain"
+          },
+          {
+            "label": "来源主体",
+            "value": "RoboTwin Team"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "entries / cotrain:Pi_05"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json；版本 ccd0c5e841bc5a94c384e0a650b190071b7a85e2；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "(C2C + C2R) / 2，按官方公式计算"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/Physical-Intelligence/openpi",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 π0.5 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "robotwin_clean_cotrain:X_WAM": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "RoboTwin 2.0"
+          },
+          {
+            "label": "训练与评测",
+            "value": "Clean-only · 多任务联合训练 · 每任务 50 条 Clean 演示 · 50 tasks · Aloha-AgileX"
+          },
+          {
+            "label": "协议说明",
+            "value": "RoboTwin 2.0 Clean-only 训练；每任务 50 条 demo_clean，共 50 个任务，在 demo_clean 与 demo_randomized 各评测 100 次。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：entries / cotrain:X_WAM。C2C: 70.0；C2R: 25.8；Avg: 47.9。"
+          },
+          {
+            "label": "训练分组",
+            "value": "cotrain"
+          },
+          {
+            "label": "来源主体",
+            "value": "RoboTwin Team"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "entries / cotrain:X_WAM"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json；版本 ccd0c5e841bc5a94c384e0a650b190071b7a85e2；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "(C2C + C2R) / 2，按官方公式计算"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 X-WAM 的公开训练/评测代码链接；没有把论文或榜单链接当作资源。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 X-WAM 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "robotwin_clean_cotrain:X_VLA": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "RoboTwin 2.0"
+          },
+          {
+            "label": "训练与评测",
+            "value": "Clean-only · 多任务联合训练 · 每任务 50 条 Clean 演示 · 50 tasks · Aloha-AgileX"
+          },
+          {
+            "label": "协议说明",
+            "value": "RoboTwin 2.0 Clean-only 训练；每任务 50 条 demo_clean，共 50 个任务，在 demo_clean 与 demo_randomized 各评测 100 次。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：entries / cotrain:X_VLA。C2C: 68.0；C2R: 20.9；Avg: 44.45。"
+          },
+          {
+            "label": "训练分组",
+            "value": "cotrain"
+          },
+          {
+            "label": "来源主体",
+            "value": "RoboTwin Team"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "entries / cotrain:X_VLA"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json；版本 ccd0c5e841bc5a94c384e0a650b190071b7a85e2；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "(C2C + C2R) / 2，按官方公式计算"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 X-VLA 的公开训练/评测代码链接；没有把论文或榜单链接当作资源。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 X-VLA 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "robotwin_clean_cotrain:Xiaomi_Robotics_0": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "RoboTwin 2.0"
+          },
+          {
+            "label": "训练与评测",
+            "value": "Clean-only · 多任务联合训练 · 每任务 50 条 Clean 演示 · 50 tasks · Aloha-AgileX"
+          },
+          {
+            "label": "协议说明",
+            "value": "RoboTwin 2.0 Clean-only 训练；每任务 50 条 demo_clean，共 50 个任务，在 demo_clean 与 demo_randomized 各评测 100 次。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：entries / cotrain:Xiaomi_Robotics_0。C2C: 62.9；C2R: 18.2；Avg: 40.55。"
+          },
+          {
+            "label": "训练分组",
+            "value": "cotrain"
+          },
+          {
+            "label": "来源主体",
+            "value": "RoboTwin Team"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "entries / cotrain:Xiaomi_Robotics_0"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json；版本 ccd0c5e841bc5a94c384e0a650b190071b7a85e2；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "(C2C + C2R) / 2，按官方公式计算"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 Xiaomi Robotics-0 的公开训练/评测代码链接；没有把论文或榜单链接当作资源。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 Xiaomi Robotics-0 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "robotwin_clean_cotrain:EventVLA": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "RoboTwin 2.0"
+          },
+          {
+            "label": "训练与评测",
+            "value": "Clean-only · 多任务联合训练 · 每任务 50 条 Clean 演示 · 50 tasks · Aloha-AgileX"
+          },
+          {
+            "label": "协议说明",
+            "value": "RoboTwin 2.0 Clean-only 训练；每任务 50 条 demo_clean，共 50 个任务，在 demo_clean 与 demo_randomized 各评测 100 次。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：entries / cotrain:EventVLA。C2C: 65.6；C2R: 15.7；Avg: 40.65。"
+          },
+          {
+            "label": "训练分组",
+            "value": "cotrain"
+          },
+          {
+            "label": "来源主体",
+            "value": "RoboTwin Team"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "entries / cotrain:EventVLA"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json；版本 ccd0c5e841bc5a94c384e0a650b190071b7a85e2；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "(C2C + C2R) / 2，按官方公式计算"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 EventVLA 的公开训练/评测代码链接；没有把论文或榜单链接当作资源。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 EventVLA 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "robotwin_clean_cotrain:AHA_WAM": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "RoboTwin 2.0"
+          },
+          {
+            "label": "训练与评测",
+            "value": "Clean-only · 多任务联合训练 · 每任务 50 条 Clean 演示 · 50 tasks · Aloha-AgileX"
+          },
+          {
+            "label": "协议说明",
+            "value": "RoboTwin 2.0 Clean-only 训练；每任务 50 条 demo_clean，共 50 个任务，在 demo_clean 与 demo_randomized 各评测 100 次。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：entries / cotrain:AHA_WAM。C2C: 64.3；C2R: 3.2；Avg: 33.75。"
+          },
+          {
+            "label": "训练分组",
+            "value": "cotrain"
+          },
+          {
+            "label": "来源主体",
+            "value": "RoboTwin Team"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "entries / cotrain:AHA_WAM"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json；版本 ccd0c5e841bc5a94c384e0a650b190071b7a85e2；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "(C2C + C2R) / 2，按官方公式计算"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/serene-sivy/aha-wam",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 AHA-WAM 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "robotwin_clean_cotrain:FastWAM": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "RoboTwin 2.0"
+          },
+          {
+            "label": "训练与评测",
+            "value": "Clean-only · 多任务联合训练 · 每任务 50 条 Clean 演示 · 50 tasks · Aloha-AgileX"
+          },
+          {
+            "label": "协议说明",
+            "value": "RoboTwin 2.0 Clean-only 训练；每任务 50 条 demo_clean，共 50 个任务，在 demo_clean 与 demo_randomized 各评测 100 次。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：entries / cotrain:FastWAM。C2C: 77.8；C2R: 1.9；Avg: 39.85。"
+          },
+          {
+            "label": "训练分组",
+            "value": "cotrain"
+          },
+          {
+            "label": "来源主体",
+            "value": "RoboTwin Team"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "entries / cotrain:FastWAM"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json；版本 ccd0c5e841bc5a94c384e0a650b190071b7a85e2；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "(C2C + C2R) / 2，按官方公式计算"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/yuantianyuan01/FastWAM",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/yuanty/fastwam",
+      "note": "链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。"
+    }
+  },
+  "robotwin_clean_cotrain:Spatial_Forcing": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "RoboTwin 2.0"
+          },
+          {
+            "label": "训练与评测",
+            "value": "Clean-only · 多任务联合训练 · 每任务 50 条 Clean 演示 · 50 tasks · Aloha-AgileX"
+          },
+          {
+            "label": "协议说明",
+            "value": "RoboTwin 2.0 Clean-only 训练；每任务 50 条 demo_clean，共 50 个任务，在 demo_clean 与 demo_randomized 各评测 100 次。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：entries / cotrain:Spatial_Forcing。C2C: 77.2；C2R: 26.74；Avg: 51.97。"
+          },
+          {
+            "label": "训练分组",
+            "value": "cotrain"
+          },
+          {
+            "label": "来源主体",
+            "value": "RoboTwin Team"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "entries / cotrain:Spatial_Forcing"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json；版本 ccd0c5e841bc5a94c384e0a650b190071b7a85e2；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "(C2C + C2R) / 2，按官方公式计算"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 Spatial Forcing 的公开训练/评测代码链接；没有把论文或榜单链接当作资源。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 Spatial Forcing 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "robotwin_clean_cotrain:starVLA": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "RoboTwin 2.0"
+          },
+          {
+            "label": "训练与评测",
+            "value": "Clean-only · 多任务联合训练 · 每任务 50 条 Clean 演示 · 50 tasks · Aloha-AgileX"
+          },
+          {
+            "label": "协议说明",
+            "value": "RoboTwin 2.0 Clean-only 训练；每任务 50 条 demo_clean，共 50 个任务，在 demo_clean 与 demo_randomized 各评测 100 次。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：entries / cotrain:starVLA。C2C: 46.52；C2R: 3.16；Avg: 24.84。"
+          },
+          {
+            "label": "训练分组",
+            "value": "cotrain"
+          },
+          {
+            "label": "来源主体",
+            "value": "RoboTwin Team"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "entries / cotrain:starVLA"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json；版本 ccd0c5e841bc5a94c384e0a650b190071b7a85e2；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "(C2C + C2R) / 2，按官方公式计算"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/starVLA/starVLA",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 starVLA 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "robotwin_clean_cotrain:Abot_M0": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "RoboTwin 2.0"
+          },
+          {
+            "label": "训练与评测",
+            "value": "Clean-only · 多任务联合训练 · 每任务 50 条 Clean 演示 · 50 tasks · Aloha-AgileX"
+          },
+          {
+            "label": "协议说明",
+            "value": "RoboTwin 2.0 Clean-only 训练；每任务 50 条 demo_clean，共 50 个任务，在 demo_clean 与 demo_randomized 各评测 100 次。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：entries / cotrain:Abot_M0。C2C: 57.4；C2R: 30.36；Avg: 43.88。"
+          },
+          {
+            "label": "训练分组",
+            "value": "cotrain"
+          },
+          {
+            "label": "来源主体",
+            "value": "RoboTwin Team"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "entries / cotrain:Abot_M0"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json；版本 ccd0c5e841bc5a94c384e0a650b190071b7a85e2；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "(C2C + C2R) / 2，按官方公式计算"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/amap-cvlab/ABot-Manipulation",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://huggingface.co/acvlab/ABot-M0-RoboTwin2",
+      "note": "链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。"
+    }
+  },
+  "robotwin_clean_cotrain:GalaxeaVLA": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "RoboTwin 2.0"
+          },
+          {
+            "label": "训练与评测",
+            "value": "Clean-only · 多任务联合训练 · 每任务 50 条 Clean 演示 · 50 tasks · Aloha-AgileX"
+          },
+          {
+            "label": "协议说明",
+            "value": "RoboTwin 2.0 Clean-only 训练；每任务 50 条 demo_clean，共 50 个任务，在 demo_clean 与 demo_randomized 各评测 100 次。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：entries / cotrain:GalaxeaVLA。C2C: 62.7；C2R: 12.72；Avg: 37.71。"
+          },
+          {
+            "label": "训练分组",
+            "value": "cotrain"
+          },
+          {
+            "label": "来源主体",
+            "value": "RoboTwin Team"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "entries / cotrain:GalaxeaVLA"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json；版本 ccd0c5e841bc5a94c384e0a650b190071b7a85e2；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "(C2C + C2R) / 2，按官方公式计算"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 GalaxeaVLA 的公开训练/评测代码链接；没有把论文或榜单链接当作资源。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 GalaxeaVLA 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "robotwin_clean_cotrain:4D_WAM": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "RoboTwin 2.0"
+          },
+          {
+            "label": "训练与评测",
+            "value": "Clean-only · 多任务联合训练 · 每任务 50 条 Clean 演示 · 50 tasks · Aloha-AgileX"
+          },
+          {
+            "label": "协议说明",
+            "value": "RoboTwin 2.0 Clean-only 训练；每任务 50 条 demo_clean，共 50 个任务，在 demo_clean 与 demo_randomized 各评测 100 次。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：entries / cotrain:4D_WAM。C2C: 81.5；C2R: 41.8；Avg: 61.65。"
+          },
+          {
+            "label": "训练分组",
+            "value": "cotrain"
+          },
+          {
+            "label": "来源主体",
+            "value": "OpenHelix Robotics"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "entries / cotrain:4D_WAM"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json；版本 ccd0c5e841bc5a94c384e0a650b190071b7a85e2；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "(C2C + C2R) / 2，按官方公式计算"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 4D-WAM 的公开训练/评测代码链接；没有把论文或榜单链接当作资源。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 4D-WAM 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "robotwin_clean_cotrain:OLA_Geo": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "RoboTwin 2.0"
+          },
+          {
+            "label": "训练与评测",
+            "value": "Clean-only · 多任务联合训练 · 每任务 50 条 Clean 演示 · 50 tasks · Aloha-AgileX"
+          },
+          {
+            "label": "协议说明",
+            "value": "RoboTwin 2.0 Clean-only 训练；每任务 50 条 demo_clean，共 50 个任务，在 demo_clean 与 demo_randomized 各评测 100 次。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：entries / cotrain:OLA_Geo。C2C: 82.96；C2R: 33.64；Avg: 58.3。"
+          },
+          {
+            "label": "训练分组",
+            "value": "cotrain"
+          },
+          {
+            "label": "来源主体",
+            "value": "OLA-HKUSTGZ"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "entries / cotrain:OLA_Geo"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json；版本 ccd0c5e841bc5a94c384e0a650b190071b7a85e2；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "(C2C + C2R) / 2，按官方公式计算"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 OLA-Geo 的公开训练/评测代码链接；没有把论文或榜单链接当作资源。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 OLA-Geo 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "robotwin_clean_cotrain:OLA_Sem": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "RoboTwin 2.0"
+          },
+          {
+            "label": "训练与评测",
+            "value": "Clean-only · 多任务联合训练 · 每任务 50 条 Clean 演示 · 50 tasks · Aloha-AgileX"
+          },
+          {
+            "label": "协议说明",
+            "value": "RoboTwin 2.0 Clean-only 训练；每任务 50 条 demo_clean，共 50 个任务，在 demo_clean 与 demo_randomized 各评测 100 次。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：entries / cotrain:OLA_Sem。C2C: 75.12；C2R: 67.56；Avg: 71.34。"
+          },
+          {
+            "label": "训练分组",
+            "value": "cotrain"
+          },
+          {
+            "label": "来源主体",
+            "value": "OLA-HKUSTGZ"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "entries / cotrain:OLA_Sem"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json；版本 ccd0c5e841bc5a94c384e0a650b190071b7a85e2；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "(C2C + C2R) / 2，按官方公式计算"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 OLA-Sem 的公开训练/评测代码链接；没有把论文或榜单链接当作资源。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 OLA-Sem 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "robotwin_clean_sft:RDT": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "RoboTwin 2.0"
+          },
+          {
+            "label": "训练与评测",
+            "value": "Clean-only · 单任务 SFT · 每任务 50 条 Clean 演示 · 50 tasks · Aloha-AgileX"
+          },
+          {
+            "label": "协议说明",
+            "value": "RoboTwin 2.0 Clean-only 训练；每任务 50 条 demo_clean，共 50 个任务，在 demo_clean 与 demo_randomized 各评测 100 次。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：entries / sft:RDT。C2C: 34.5；C2R: 13.72；Avg: 24.11。"
+          },
+          {
+            "label": "训练分组",
+            "value": "sft"
+          },
+          {
+            "label": "来源主体",
+            "value": "RoboTwin Team"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "entries / sft:RDT"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json；版本 ccd0c5e841bc5a94c384e0a650b190071b7a85e2；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "(C2C + C2R) / 2，按官方公式计算"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 RDT 的公开训练/评测代码链接；没有把论文或榜单链接当作资源。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 RDT 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "robotwin_clean_sft:π0": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "RoboTwin 2.0"
+          },
+          {
+            "label": "训练与评测",
+            "value": "Clean-only · 单任务 SFT · 每任务 50 条 Clean 演示 · 50 tasks · Aloha-AgileX"
+          },
+          {
+            "label": "协议说明",
+            "value": "RoboTwin 2.0 Clean-only 训练；每任务 50 条 demo_clean，共 50 个任务，在 demo_clean 与 demo_randomized 各评测 100 次。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：entries / sft:π0。C2C: 46.42；C2R: 16.34；Avg: 31.38。"
+          },
+          {
+            "label": "训练分组",
+            "value": "sft"
+          },
+          {
+            "label": "来源主体",
+            "value": "RoboTwin Team"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "entries / sft:π0"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json；版本 ccd0c5e841bc5a94c384e0a650b190071b7a85e2；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "(C2C + C2R) / 2，按官方公式计算"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/Physical-Intelligence/openpi",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 π0 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "robotwin_clean_sft:ACT": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "RoboTwin 2.0"
+          },
+          {
+            "label": "训练与评测",
+            "value": "Clean-only · 单任务 SFT · 每任务 50 条 Clean 演示 · 50 tasks · Aloha-AgileX"
+          },
+          {
+            "label": "协议说明",
+            "value": "RoboTwin 2.0 Clean-only 训练；每任务 50 条 demo_clean，共 50 个任务，在 demo_clean 与 demo_randomized 各评测 100 次。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：entries / sft:ACT。C2C: 29.74；C2R: 1.74；Avg: 15.74。"
+          },
+          {
+            "label": "训练分组",
+            "value": "sft"
+          },
+          {
+            "label": "来源主体",
+            "value": "RoboTwin Team"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "entries / sft:ACT"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json；版本 ccd0c5e841bc5a94c384e0a650b190071b7a85e2；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "(C2C + C2R) / 2，按官方公式计算"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 ACT 的公开训练/评测代码链接；没有把论文或榜单链接当作资源。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 ACT 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "robotwin_clean_sft:DP": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "RoboTwin 2.0"
+          },
+          {
+            "label": "训练与评测",
+            "value": "Clean-only · 单任务 SFT · 每任务 50 条 Clean 演示 · 50 tasks · Aloha-AgileX"
+          },
+          {
+            "label": "协议说明",
+            "value": "RoboTwin 2.0 Clean-only 训练；每任务 50 条 demo_clean，共 50 个任务，在 demo_clean 与 demo_randomized 各评测 100 次。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：entries / sft:DP。C2C: 28.04；C2R: 0.64；Avg: 14.34。"
+          },
+          {
+            "label": "训练分组",
+            "value": "sft"
+          },
+          {
+            "label": "来源主体",
+            "value": "RoboTwin Team"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "entries / sft:DP"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json；版本 ccd0c5e841bc5a94c384e0a650b190071b7a85e2；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "(C2C + C2R) / 2，按官方公式计算"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 DP 的公开训练/评测代码链接；没有把论文或榜单链接当作资源。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 DP 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  },
+  "robotwin_clean_sft:DP3": {
+    "verified_at": "2026-09-15",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "RoboTwin 2.0"
+          },
+          {
+            "label": "训练与评测",
+            "value": "Clean-only · 单任务 SFT · 每任务 50 条 Clean 演示 · 50 tasks · Aloha-AgileX"
+          },
+          {
+            "label": "协议说明",
+            "value": "RoboTwin 2.0 Clean-only 训练；每任务 50 条 demo_clean，共 50 个任务，在 demo_clean 与 demo_randomized 各评测 100 次。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：entries / sft:DP3。C2C: 55.24；C2R: 4.96；Avg: 30.1。"
+          },
+          {
+            "label": "训练分组",
+            "value": "sft"
+          },
+          {
+            "label": "来源主体",
+            "value": "RoboTwin Team"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "entries / sft:DP3"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json；版本 ccd0c5e841bc5a94c384e0a650b190071b7a85e2；核验日期 2026-09-15。"
+          },
+          {
+            "label": "统计口径",
+            "value": "(C2C + C2R) / 2，按官方公式计算"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/ccd0c5e841bc5a94c384e0a650b190071b7a85e2/data/robotwin_leaderboard.json",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 DP3 的公开训练/评测代码链接；没有把论文或榜单链接当作资源。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "待核验",
+      "url": null,
+      "note": "截至本次核验，未确认 DP3 的公开模型权重链接；没有把论文或榜单链接当作资源。"
+    }
+  }
+}
