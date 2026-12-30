@@ -461,5 +461,18 @@
     "benchmark": "LIBERO",
     "result_status": "reported",
     "notes": "2026-09-14 核对原论文主结果。"
+  },
+  {
+    "model": "AirDive",
+    "category": "Reference Policy",
+    "year": 2026,
+    "organization": null,
+    "paper": "https://modaxiansheng.github.io/AirDive/papers/AirDive-20261229.pdf",
+    "github": "https://github.com/modaxiansheng/AirDive",
+    "huggingface": null,
+    "parent_model": null,
+    "benchmark": "LIBERO",
+    "result_status": "reported",
+    "notes": "任务程序与冻结模型配合执行。LIBERO 和 LIBERO-Plus 分别使用不同的控制器。"
   }
 ]

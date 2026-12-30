@@ -928,5 +928,34 @@
       }
     ],
     "notes": "发布状态与论文分数的复现状态分开记录。"
+  },
+  {
+    "model": "AirDive",
+    "code": "released",
+    "pretrained_checkpoint": null,
+    "libero_checkpoint": "not_applicable",
+    "huggingface": null,
+    "evaluation_code": "released",
+    "reproduce_level": null,
+    "verified_at": "2026-12-30",
+    "libero_suites": [],
+    "evidence": [
+      {
+        "field": "code",
+        "url": "https://github.com/modaxiansheng/AirDive/tree/93a88a60a223427cefc5856d16dcbde6f47718af/airdive_joint",
+        "locator": "Joint controller implementation in airdive_joint/"
+      },
+      {
+        "field": "evaluation_code",
+        "url": "https://github.com/modaxiansheng/AirDive/blob/93a88a60a223427cefc5856d16dcbde6f47718af/scripts/joint_libero.py",
+        "locator": "Rollout entry point with joint mode, base stage and shard selection"
+      },
+      {
+        "field": "libero_checkpoint",
+        "url": "https://modaxiansheng.github.io/AirDive/papers/AirDive-20261229.pdf#page=51",
+        "locator": "Appendix K, LIBERO and LIBERO-PRO. Hand-written skills and frozen rankings, no LIBERO-trained weights."
+      }
+    ],
+    "notes": "控制器和评测入口已公开。冻结语言模型是外部组件。未训练 LIBERO 专用权重。"
   }
 ]

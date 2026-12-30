@@ -1039,5 +1039,76 @@
       "url": "https://console.cloud.google.com/storage/browser/openpi-assets/checkpoints/pi05_libero",
       "note": "官方地址 gs://openpi-assets/checkpoints/pi05_libero；OpenPI LIBERO README 明确关联 30K finetuned 结果。"
     }
+  },
+  "airdive_20261229_libero_joint": {
+    "verified_at": "2026-12-30",
+    "sections": [
+      {
+        "title": "训练与执行",
+        "items": [
+          {
+            "label": "策略",
+            "value": "使用 Joint 控制器和手写技能，模型权重保持冻结。"
+          },
+          {
+            "label": "观测",
+            "value": "使用带标定的 RGB-D。几何检查可唯一确定动作时直接执行。"
+          },
+          {
+            "label": "语言排序",
+            "value": "每局请求 Qwen3.5-4B 对技能排序，53 局用到排序结果。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://modaxiansheng.github.io/AirDive/papers/AirDive-20261229.pdf#page=51",
+            "label": "论文附录 K"
+          },
+          {
+            "url": "https://github.com/modaxiansheng/AirDive/blob/93a88a60a223427cefc5856d16dcbde6f47718af/docs/base-comparison.md",
+            "label": "控制器与评测设置"
+          }
+        ]
+      },
+      {
+        "title": "结果与评测范围",
+        "items": [
+          {
+            "label": "起点",
+            "value": "4 套任务各 10 个，每个任务 50 个初态。种子为 2026。开发阶段使用过的 200 个试验起点各计一次。"
+          },
+          {
+            "label": "成功数",
+            "value": "Spatial 496/500，Object 496/500，Goal 475/500，Long 438/500，共 1,905/2,000。"
+          },
+          {
+            "label": "复算",
+            "value": "按 joint_success 统计完整运行。表 1 的干预实验另计。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://modaxiansheng.github.io/AirDive/papers/AirDive-20261229.pdf#page=52",
+            "label": "表 74 和表 75"
+          },
+          {
+            "url": "https://github.com/modaxiansheng/AirDive/blob/93a88a60a223427cefc5856d16dcbde6f47718af/results/base-paired.csv",
+            "label": "逐局记录"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "url": "https://github.com/modaxiansheng/AirDive/blob/93a88a60a223427cefc5856d16dcbde6f47718af/scripts/joint_libero.py",
+      "label": "已公开评测代码",
+      "note": "可执行 Joint 控制器，需另行准备模拟环境和冻结组件。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "url": null,
+      "label": "无需专用权重",
+      "note": "使用冻结的文本模型。无需训练或加载 LIBERO 专用策略检查点。"
+    }
   }
 }

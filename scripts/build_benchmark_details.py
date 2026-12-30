@@ -6,6 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 CODE = {
+    'AirDive': 'https://github.com/modaxiansheng/AirDive/tree/93a88a60a223427cefc5856d16dcbde6f47718af/controllers/libero_plus',
     'OpenVLA': 'https://github.com/openvla/openvla',
     'OpenVLA-OFT': 'https://github.com/openvla-oft/openvla-oft',
     'NORA': 'https://github.com/declare-lab/nora',
@@ -75,7 +76,7 @@ def detail(row, benchmark):
     if benchmark == 'libero-plus':
         metric_lines = '；'.join(f'{key}: {row[key] if row[key] is not None else "—"}'
                                  for key in ('camera', 'robot', 'language', 'light', 'background', 'noise', 'layout', 'total'))
-        protocol = 'LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。'
+        protocol = row.get('protocol_note', 'LIBERO-Plus 七类扰动零样本评测；训练设置以该记录的来源说明为准。')
         result = f'来源表：{row.get("source_table", "—")}。{metric_lines}。'
         setting = row.get('setting', '—')
         source = f'{row.get("source_url", "—")}；版本 {row.get("source_version", "—")}；核验日期 {row.get("verified_at", "—")}。'
@@ -85,7 +86,10 @@ def detail(row, benchmark):
         setting = row.get('setting', '—')
         source = f'{row.get("source_url", "—")}；版本 {row.get("source_version", "—")}；核验日期 {row.get("verified_at", "—")}。'
     code = asset(code_url, '已公开', '链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。') if code_url else unknown('训练/评测代码', model)
-    if model in PARTIAL_WEIGHTS:
+    if row.get('checkpoint_status') == 'not_applicable':
+        weights = {'status': 'unknown', 'label': '无需专用权重', 'url': None,
+                   'note': '该评测设置无需专门的任务策略权重。'}
+    elif model in PARTIAL_WEIGHTS:
         weights = asset(weight_url, '部分公开',
                         '当前链接仅指向 LIBERO-Spatial 检查点；完整四套件评测需要各套件对应权重，因此不标为完整发布。',
                         status='partial')

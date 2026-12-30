@@ -2234,5 +2234,91 @@
       "url": "https://huggingface.co/CokeAnd1ce/JEPA_WAM",
       "note": "链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。"
     }
+  },
+  "libero_plus_airdive_20261229": {
+    "verified_at": "2026-12-30",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "Benchmark",
+            "value": "libero plus"
+          },
+          {
+            "label": "训练与评测",
+            "value": "独立的手写技能程序与冻结模型，未做 LIBERO-Plus 微调。使用米制深度和扰动后的真实相机位姿。"
+          },
+          {
+            "label": "协议说明",
+            "value": "七类扰动共 10,030 个变体，种子 7，每个变体一次。开发时使用过评测变体。图像噪声不影响深度。265 局由冻结模型改写指令。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://modaxiansheng.github.io/AirDive/papers/AirDive-20261229.pdf#page=53",
+            "label": "查看来源"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "结果表",
+            "value": "来源表：Table 79, p. 53。camera: 90.18；robot: 96.9；language: 91.41；light: 98.95；background: 100.0；noise: 97.44；layout: 87.28；total: 94.18。"
+          },
+          {
+            "label": "训练分组",
+            "value": "baseline"
+          },
+          {
+            "label": "来源主体",
+            "value": "model_authors"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://modaxiansheng.github.io/AirDive/papers/AirDive-20261229.pdf#page=53",
+            "label": "Table 79, p. 53"
+          }
+        ]
+      },
+      {
+        "title": "可追溯性",
+        "items": [
+          {
+            "label": "来源版本",
+            "value": "https://modaxiansheng.github.io/AirDive/papers/AirDive-20261229.pdf#page=53；版本 AirDive 2026-12-29；核验日期 2026-12-30。"
+          },
+          {
+            "label": "统计口径",
+            "value": "表 79 按变体汇总，9,446/10,030。表 2 按 40 个基础任务等权平均，两者均为 94.18%。"
+          },
+          {
+            "label": "核验限制",
+            "value": "公开来源转录；本站未重新运行模型。缺失指标用 — 表示，不表示 0。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://modaxiansheng.github.io/AirDive/papers/AirDive-20261229.pdf#page=53",
+            "label": "原始出处"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/modaxiansheng/AirDive/tree/93a88a60a223427cefc5856d16dcbde6f47718af/controllers/libero_plus",
+      "note": "链接指向模型或评测代码仓库；本站仅核验链接存在，不代表复现成绩。"
+    },
+    "libero_weights": {
+      "status": "unknown",
+      "label": "无需专用权重",
+      "url": null,
+      "note": "该评测设置无需专门的任务策略权重。"
+    }
   }
 }
