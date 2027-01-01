@@ -466,13 +466,13 @@
     "model": "AirDive",
     "category": "Reference Policy",
     "year": 2026,
-    "organization": null,
-    "paper": "https://modaxiansheng.github.io/AirDive/papers/AirDive-20261229.pdf",
+    "organization": "Nanyang Technological University, Shanghai Artificial Intelligence Laboratory, Dalian University of Technology, PsiBot, Beijing Jiaotong University",
+    "paper": "https://arxiv.org/abs/2612.47757v1",
     "github": "https://github.com/modaxiansheng/AirDive",
     "huggingface": null,
     "parent_model": null,
     "benchmark": "LIBERO",
     "result_status": "reported",
-    "notes": "任务程序与冻结模型配合执行。LIBERO 和 LIBERO-Plus 分别使用不同的控制器。"
+    "notes": "LIBERO 与 LIBERO-Plus 各使用独立的任务程序。技能开发有 AI 编程助手参与，模型权重保持冻结。"
   }
 ]

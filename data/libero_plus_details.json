@@ -2235,8 +2235,8 @@
       "note": "链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。"
     }
   },
-  "libero_plus_airdive_20261229": {
-    "verified_at": "2026-12-30",
+  "libero_plus_airdive_20261230": {
+    "verified_at": "2027-01-01",
     "sections": [
       {
         "title": "实验设置",
@@ -2247,7 +2247,7 @@
           },
           {
             "label": "训练与评测",
-            "value": "独立的手写技能程序与冻结模型，未做 LIBERO-Plus 微调。使用米制深度和扰动后的真实相机位姿。"
+            "value": "独立的技能程序与冻结模型，未做 LIBERO-Plus 微调。技能开发有 AI 编程助手参与。使用米制深度和扰动后的真实相机位姿。"
           },
           {
             "label": "协议说明",
@@ -2256,7 +2256,7 @@
         ],
         "sources": [
           {
-            "url": "https://modaxiansheng.github.io/AirDive/papers/AirDive-20261229.pdf#page=53",
+            "url": "https://arxiv.org/pdf/2612.47757v1#page=59",
             "label": "查看来源"
           }
         ]
@@ -2266,7 +2266,7 @@
         "items": [
           {
             "label": "结果表",
-            "value": "来源表：Table 79, p. 53。camera: 90.18；robot: 96.9；language: 91.41；light: 98.95；background: 100.0；noise: 97.44；layout: 87.28；total: 94.18。"
+            "value": "来源表：Table 79, p. 59。camera: 90.18；robot: 96.9；language: 91.41；light: 98.95；background: 100.0；noise: 97.44；layout: 87.28；total: 94.18。"
           },
           {
             "label": "训练分组",
@@ -2279,8 +2279,8 @@
         ],
         "sources": [
           {
-            "url": "https://modaxiansheng.github.io/AirDive/papers/AirDive-20261229.pdf#page=53",
-            "label": "Table 79, p. 53"
+            "url": "https://arxiv.org/pdf/2612.47757v1#page=59",
+            "label": "Table 79, p. 59"
           }
         ]
       },
@@ -2289,11 +2289,11 @@
         "items": [
           {
             "label": "来源版本",
-            "value": "https://modaxiansheng.github.io/AirDive/papers/AirDive-20261229.pdf#page=53；版本 AirDive 2026-12-29；核验日期 2026-12-30。"
+            "value": "https://arxiv.org/pdf/2612.47757v1#page=59；版本 2612.47757v1；核验日期 2027-01-01。"
           },
           {
             "label": "统计口径",
-            "value": "表 79 按变体汇总，9,446/10,030。表 2 按 40 个基础任务等权平均，两者均为 94.18%。"
+            "value": "表 79 按变体汇总，9,446/10,030。表 72 按 40 个基础任务等权平均，两者均为 94.18%。"
           },
           {
             "label": "核验限制",
@@ -2302,7 +2302,7 @@
         ],
         "sources": [
           {
-            "url": "https://modaxiansheng.github.io/AirDive/papers/AirDive-20261229.pdf#page=53",
+            "url": "https://arxiv.org/pdf/2612.47757v1#page=59",
             "label": "原始出处"
           }
         ]

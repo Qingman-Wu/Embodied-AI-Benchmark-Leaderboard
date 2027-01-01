@@ -30,7 +30,7 @@ class BenchmarkDetailsTests(unittest.TestCase):
                               self._details('data/libero_plus_details.json'))
 
     def test_program_based_policy_retains_its_protocol_and_no_weight_link(self):
-        rid = 'libero_plus_airdive_20261229'
+        rid = 'libero_plus_airdive_20261230'
         row = next(r for r in self._rows('data/libero_plus_results.jsonl') if r['id'] == rid)
         detail = self._details('data/libero_plus_details.json')[rid]
         self.assertEqual(row['category'], 'Reference Policy')

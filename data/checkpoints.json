@@ -937,7 +937,7 @@
     "huggingface": null,
     "evaluation_code": "released",
     "reproduce_level": null,
-    "verified_at": "2026-12-30",
+    "verified_at": "2027-01-01",
     "libero_suites": [],
     "evidence": [
       {
@@ -952,8 +952,8 @@
       },
       {
         "field": "libero_checkpoint",
-        "url": "https://modaxiansheng.github.io/AirDive/papers/AirDive-20261229.pdf#page=51",
-        "locator": "Appendix K, LIBERO and LIBERO-PRO. Hand-written skills and frozen rankings, no LIBERO-trained weights."
+        "url": "https://arxiv.org/pdf/2612.47757v1#page=55",
+        "locator": "Appendix K, Table 72. Scripted skills developed with AI coding agents and frozen models. No LIBERO-trained policy weights."
       }
     ],
     "notes": "控制器和评测入口已公开。冻结语言模型是外部组件。未训练 LIBERO 专用权重。"

@@ -1040,15 +1040,15 @@
       "note": "官方地址 gs://openpi-assets/checkpoints/pi05_libero；OpenPI LIBERO README 明确关联 30K finetuned 结果。"
     }
   },
-  "airdive_20261229_libero_joint": {
-    "verified_at": "2026-12-30",
+  "airdive_20261230_libero_joint": {
+    "verified_at": "2027-01-01",
     "sections": [
       {
         "title": "训练与执行",
         "items": [
           {
             "label": "策略",
-            "value": "使用 Joint 控制器和手写技能，模型权重保持冻结。"
+            "value": "使用 Joint 控制器与脚本技能，技能开发有 AI 编程助手参与。模型权重保持冻结。"
           },
           {
             "label": "观测",
@@ -1061,7 +1061,7 @@
         ],
         "sources": [
           {
-            "url": "https://modaxiansheng.github.io/AirDive/papers/AirDive-20261229.pdf#page=51",
+            "url": "https://arxiv.org/pdf/2612.47757v1#page=55",
             "label": "论文附录 K"
           },
           {
@@ -1088,7 +1088,7 @@
         ],
         "sources": [
           {
-            "url": "https://modaxiansheng.github.io/AirDive/papers/AirDive-20261229.pdf#page=52",
+            "url": "https://arxiv.org/pdf/2612.47757v1#page=57",
             "label": "表 74 和表 75"
           },
           {
