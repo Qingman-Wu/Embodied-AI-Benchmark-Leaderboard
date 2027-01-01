@@ -2234,5 +2234,95 @@
       "url": "https://huggingface.co/CokeAnd1ce/JEPA_WAM",
       "note": "链接指向公开检查点或模型仓库；公开文件不等于本项目已复现该成绩。"
     }
+  },
+  "libero_plus_scene2expert_20270101": {
+    "verified_at": "2027-01-01",
+    "sections": [
+      {
+        "title": "实验设置",
+        "items": [
+          {
+            "label": "训练与执行",
+            "value": "原版 LIBERO 自生成仿真数据训练，零人类示范。11 个视觉 CNN、2 个 MLP 与显式闭环控制程序。执行时使用双路 RGB 和本体反馈，无在线智能体。"
+          },
+          {
+            "label": "指令处理",
+            "value": "作者报告。规则解析器按套件和指令选择任务程序，词表包含公开 LIBERO-Plus 改写中的部分别称。网络训练未使用 LIBERO-Plus 数据。"
+          },
+          {
+            "label": "评测",
+            "value": "种子 0，初态索引 0，每个变体一次。先稳定 10 步，四个套件每局均最多 600 步，含观察和重试。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/JouleLeap/Scene2Expert/blob/80cd72f08731d6474a8a68de0cc14568f4cf232b/docs/PROTOCOL.md",
+            "label": "评测协议"
+          },
+          {
+            "url": "https://github.com/JouleLeap/Scene2Expert/blob/80cd72f08731d6474a8a68de0cc14568f4cf232b/docs/METHOD.md",
+            "label": "控制器说明"
+          }
+        ]
+      },
+      {
+        "title": "报告成绩",
+        "items": [
+          {
+            "label": "七类扰动",
+            "value": "相机视角 96.94%，机器人初始状态 99.55%，语言指令 92.84%，光照 99.56%，背景纹理 85.97%，传感器噪声 97.94%，物体布局 87.48%。"
+          },
+          {
+            "label": "Total",
+            "value": "按变体汇总，9,484 / 10,030 = 94.56%。七类扰动等权平均为 94.32%。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/JouleLeap/Scene2Expert/blob/80cd72f08731d6474a8a68de0cc14568f4cf232b/docs/Scene2Expert.pdf",
+            "label": "技术报告第 4 页"
+          },
+          {
+            "url": "https://github.com/JouleLeap/Scene2Expert/blob/80cd72f08731d6474a8a68de0cc14568f4cf232b/libero_plus/results/SCORES.md",
+            "label": "成绩表"
+          }
+        ]
+      },
+      {
+        "title": "来源与核验",
+        "items": [
+          {
+            "label": "来源",
+            "value": "Kangyun Zhou, JouleLeap, January 2027. Performance on LIBERO-Plus, p. 4."
+          },
+          {
+            "label": "统计说明",
+            "value": "作者运行并报告的结果。机器人初态采用原生 reset() 和 set_init_state() 流程。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/JouleLeap/Scene2Expert/blob/80cd72f08731d6474a8a68de0cc14568f4cf232b/docs/Scene2Expert.pdf",
+            "label": "技术报告"
+          },
+          {
+            "url": "https://github.com/JouleLeap/Scene2Expert/blob/80cd72f08731d6474a8a68de0cc14568f4cf232b/libero_plus/results/episodes.csv",
+            "label": "逐局结果"
+          }
+        ]
+      }
+    ],
+    "training_code": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/JouleLeap/Scene2Expert/tree/80cd72f08731d6474a8a68de0cc14568f4cf232b/libero_plus/training",
+      "note": "仿真数据生成与网络复训代码。"
+    },
+    "libero_weights": {
+      "status": "released",
+      "label": "已公开",
+      "url": "https://github.com/JouleLeap/Scene2Expert/tree/80cd72f08731d6474a8a68de0cc14568f4cf232b/libero_plus/controller",
+      "note": "同一版控制程序、配置及训练权重。"
+    }
   }
 }
