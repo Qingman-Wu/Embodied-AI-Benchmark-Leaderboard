@@ -286,5 +286,21 @@
     "verified_at": "2026-09-14",
     "sha256": "5deec841d5a7da63e5bab3593798e1741d44d354507586bec8a2f9b576f12677",
     "notes": "核对指定版本 PDF 原始表格及官方训练代码、LIBERO 权重文件；分数保留论文精度。"
+  },
+  {
+    "id": "airdive_20261230",
+    "paper": "AirDive: Selective Corrections for Frozen Robot Policies",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": "Ziying Song, Wanshui Gan, Lei Yang, Lin Liu, Zirui Li, Zhuoran Xu, Caiyan Jia, Chen Lv",
+    "paper_url": "https://arxiv.org/abs/2612.47757v1",
+    "source_url": "https://arxiv.org/pdf/2612.47757v1",
+    "source_type": "paper_pdf",
+    "source_version": "2612.47757v1",
+    "source_table": "Table 75",
+    "source_page": 57,
+    "verified_at": "2027-01-01",
+    "sha256": "f9112e806ad3ca7228fb7a124db1751947ace802016355a5a73f2451476daea7",
+    "notes": "表 72 的 Full run 汇总全量结果。第 57 页表 74、75 列出 LIBERO 的分项计数与成功率，第 59 页表 79 列出 LIBERO-Plus 的分项。"
   }
 ]

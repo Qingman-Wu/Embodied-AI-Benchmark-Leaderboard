@@ -29,6 +29,17 @@ class BenchmarkDetailsTests(unittest.TestCase):
         self._assert_complete(self._rows('data/libero_plus_results.jsonl'),
                               self._details('data/libero_plus_details.json'))
 
+    def test_program_based_policy_retains_its_protocol_and_no_weight_link(self):
+        rid = 'libero_plus_airdive_20261230'
+        row = next(r for r in self._rows('data/libero_plus_results.jsonl') if r['id'] == rid)
+        detail = self._details('data/libero_plus_details.json')[rid]
+        self.assertEqual(row['category'], 'Reference Policy')
+        self.assertEqual(row['checkpoint_status'], 'not_applicable')
+        self.assertIsNone(detail['libero_weights']['url'])
+        self.assertEqual(detail['libero_weights']['label'], '无需专用权重')
+        self.assertIn(row['protocol_note'],
+                      [i['value'] for sec in detail['sections'] for i in sec['items']])
+
     def test_robotwin_details_cover_every_record(self):
         self._assert_complete(self._rows('data/robotwin_clean_results.jsonl'),
                               self._details('data/robotwin_clean_details.json'))

@@ -461,5 +461,18 @@
     "benchmark": "LIBERO",
     "result_status": "reported",
     "notes": "2026-09-14 核对原论文主结果。"
+  },
+  {
+    "model": "AirDive",
+    "category": "Reference Policy",
+    "year": 2026,
+    "organization": "Nanyang Technological University, Shanghai Artificial Intelligence Laboratory, Dalian University of Technology, PsiBot, Beijing Jiaotong University",
+    "paper": "https://arxiv.org/abs/2612.47757v1",
+    "github": "https://github.com/modaxiansheng/AirDive",
+    "huggingface": null,
+    "parent_model": null,
+    "benchmark": "LIBERO",
+    "result_status": "reported",
+    "notes": "LIBERO 与 LIBERO-Plus 各使用独立的任务程序。技能开发有 AI 编程助手参与，模型权重保持冻结。"
   }
 ]
